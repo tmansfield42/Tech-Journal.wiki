@@ -10,6 +10,15 @@ nmap _can_ be used without sudo but in order to utilize the more advanced featur
 
 * nmap has different tags available other than -sS
 
+    -O enables OS detection (you can see what operating system devices are on)
+
+    -sT uses TCP which requires 3 way handshake
+
+    -sS doesn't actually connect with server (does not send ack packet back)
+
+    -A incorporates multiple commands into one. OS detection, version detection, script scanning and traceroute.
+
+    -[list of all tags](https://nmap.org/book/man-briefoptions.html)
 
 
 
