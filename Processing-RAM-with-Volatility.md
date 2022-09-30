@@ -13,6 +13,10 @@
 
 4. vol.exe -f xp-laptop-2005-07-04-1430.img hashdump -> prints the hashes of passwords to the screen, the hashes are the long string of hex characters.
 
+![image](https://user-images.githubusercontent.com/113706479/193176346-50bb08a4-b29a-42a5-997e-de6c2c829c46.png)
+
+
+
  
 
 
