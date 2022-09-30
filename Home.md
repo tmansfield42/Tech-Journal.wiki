@@ -1,6 +1,6 @@
 Documentation, notes, and more from my classes.
 
-
+# Freshman Year
 [SEC-110  -   Cybersecurity Fundamentals](https://github.com/tmansfield42/Tech-Journal/wiki/SEC-110-01)
 
 [SYS-140  -   System Fundamentals](https://github.com/tmansfield42/Tech-Journal/wiki/SYS-140)
