@@ -8,4 +8,11 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-2">Metasploit</a></li>
 </ul>
 </details>
+<details>
+<summary>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS-140">SYS-140</a>
+</summary>
+<ul> 
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Processing-RAM-with-Volatility">Nmap in Kali</a></li>
+
 
