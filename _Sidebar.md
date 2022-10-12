@@ -7,6 +7,9 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Nmap-command-in-kali-linux">Nmap in Kali</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-2">Metasploit</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Popping-Shells">Popping Shells</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Backdoor-a-Program">Backdoor a Program</a></li>
+
+
 
 </ul>
 </details>
