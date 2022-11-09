@@ -12,3 +12,9 @@ Download the .zip file and extract the files to the “Documents” folder.
 2. once the kali machine is connected to windows 7 machine, search for files 
 
 **search -f *.docx** if .docx doesnt show files, search for .xlsx files
+
+3. download the files onto the kali machine
+
+**download 'path to file'**
+
+4. Profit
