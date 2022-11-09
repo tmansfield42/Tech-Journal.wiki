@@ -45,21 +45,21 @@ Person 2 should have control over Person 1's computer.
 
 Now we can run other commands to enumerate a remote computer.
 
-net users - get the list of local users
+**net users** - get the list of local users
 
-net view - enumerate other hosts
+**net view** - enumerate other hosts
 
-net users /domain - enumerate other users on the domain
+**net users /domain** - enumerate other users on the domain
 
-tasklist - list of running processes
+**tasklist** - list of running processes
 
-tasklist /svc - list of services 
+**tasklist /svc** - list of services 
 
-wmic os - OS details
+**wmic os** - OS details
 
-wmic useraccount - user account details 
+**wmic useraccount** - user account details 
 
-systeminfo - detailed host information
+**systeminfo** - detailed host information
 
 
 
