@@ -8,6 +8,8 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Popping-Shells">Popping Shells</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Backdoor-Programs">Backdoor Programs</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Data-Exfiltration">Data Exfiltration</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Persistence">Persistence</a></li>
+
 
 
 
