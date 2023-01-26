@@ -11,11 +11,6 @@
 
 
 
-
-
-
-
-
 </ul>
 </details>
 <details>
@@ -36,4 +31,12 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Network-Connectivity-testing">Network Connectivity testing</a></li>
 
 
+</ul>
+</details>
+<details>
+<summary>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SEC-250">SEC-250</a>
+</summary>
+<ul> 
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Network-Connectivity-testing">firstlabgoeshere</a></li>
 
