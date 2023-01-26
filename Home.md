@@ -6,3 +6,5 @@ Documentation, notes, and more from my classes.
 [SYS-140  -   System Fundamentals](https://github.com/tmansfield42/Tech-Journal/wiki/SYS-140)
 
 [NET-150  -   Network Fundamentals](https://github.com/tmansfield42/Tech-Journal/wiki/NET-150)
+
+[SEC-250]  -  Computer & Network Security(https://github.com/tmansfield42/Tech-Journal/wiki/SEC-250)
