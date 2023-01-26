@@ -33,7 +33,7 @@
 <a href="https://github.com/tmansfield42/Tech-Journal/wiki/NET-150">NET-150</a>
 </summary>
 <ul> 
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Processing-RAM-with-Volatility">Network Connectivity testing</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Network-Connectivity-testing">Network Connectivity testing</a></li>
 
 
 
