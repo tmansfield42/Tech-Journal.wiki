@@ -1,4 +1,10 @@
- Intro to Packet Tracer and Deploying/Pinging Devices
+# Intro to Packet Tracer and Deploying/Pinging Devices
+
+**Summary**
+
+In this lab we experimented with Packet Tracer and pinged a system inside Packet Tracer with another system inside Packet Tracer.
+
+
 
 A brief (one sentence) summary describing what you did in the lab.
 Any commands or instructions that you found useful and will need to use again in the future.
