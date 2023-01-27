@@ -30,6 +30,7 @@
 <ul> 
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Network-Connectivity-testing">Network Connectivity testing</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices">Intro to Packet Tracer and Deploying/Pinging Devices</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Observing-LAN-Activity">Observing LAN Activity</a></li>
 
 
 
