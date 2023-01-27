@@ -5,8 +5,10 @@
 In this lab we experimented with Packet Tracer and pinged a system inside Packet Tracer with another system inside Packet Tracer.
 
 
+**Procedure**
 
-A brief (one sentence) summary describing what you did in the lab.
-Any commands or instructions that you found useful and will need to use again in the future.
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-Individual labs will also contain specific items to include or questions to answer within your tech journal. You'll find them at the very end of this document.
+We setup 6 PCs and 2 switches. 3 PCs per switch. We connected the PCs to the switches via Copper Straight-through wires using Ethernet0/x depending on the PC connected to the switch. We connected the switches together with Copper Cross-Over cable using Gigabit0/1 connection. 
+
+We then gave 2/6 of the PCs IPv4 addresses and pinged one of these PCs using the other. 
+
+It worked.
