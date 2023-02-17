@@ -35,7 +35,7 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Exploring-Broadcast-Domains">Exploring Broadcast Domains</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Observing-ARP-in-Packet-Tracer">Observing ARP in Packet Tracer</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Simple-Routing">Simple Routing</a></li>
-
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Creating-a-network">Creating a Network</a></li>
 
 
 
