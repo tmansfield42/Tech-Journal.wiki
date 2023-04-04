@@ -38,6 +38,9 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Creating-a-network">Creating a Network</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Simple-2-Network-Packet-Tracer-Lab">Simple 2-Network Packet Tracer Lab</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/VLSM-Lab">VLSM Lab</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/RIP-Lab">RIP Lab</a></li>
+
+
 
 
 
