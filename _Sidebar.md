@@ -40,7 +40,7 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/VLSM-Lab">VLSM Lab</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/RIP-Lab">RIP Lab</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/VLANs-in-Packet-Tracer">VLANs in Packet Tracer</a></li>
-
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Building-a-WLAN">Building a WLAN</a></li>
 
 
 
