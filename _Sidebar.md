@@ -50,8 +50,8 @@
 </summary>
 <ul> 
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-1-%E2%80%90-Environment-Setup">Environment Setup</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab2-%E2%80%90-DNS">DNS + ADDS</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-3-%E2%80%90-Linux">Linux</a></li>
-
 
 </ul>
 </details>
