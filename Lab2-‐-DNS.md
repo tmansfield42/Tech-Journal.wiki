@@ -27,5 +27,27 @@ DNS 10.0.5.2
 
 4. Just to check, ping 8.8.8.8 (google's DNS) to make sure you have external internet access. If you don't, it likely means that either your machine isn't on the LAN, ad01 isnt connected to the default gateway/firewall/fw01 properly (check with step 2), or your fw01 machine wasn't properly setup in steps 1-3 in [Lab 1](https://github.com/tmansfield42/Tech-Journal/wiki/Lab-1-%E2%80%90-Environment-Setup)
 
+***
 
+5. Open Server Manager.  From the Manage menu, Select Add Roles and Features
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/adddsroel.png)
+
+The following screenshots will show only those screens where non-default configuration is required.
+
+Select **Active Directory Domain Services->Add Features**.  Pick Active Directory Domain Services: ![](https://github.com/tmansfield42/Tech-Journal/blob/images/adds%20role.png)
+
+
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/rolecreations.png)
+
+**Choose the restart destination server option, and select yes on the confirmation dialog.**
+
+
+
+After installation, we need to configure our server to be the primary domain controller for our domain (yourname.local).  Select the link to Promote this server to a domain controller.  Make absolutely sure you have set the hostname before moving forward with promoting this system.
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/promotion.png)
+
+***
 
