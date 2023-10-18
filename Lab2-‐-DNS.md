@@ -51,3 +51,30 @@ After installation, we need to configure our server to be the primary domain con
 
 ***
 
+6. We are going to create a new forest.  Name this forest yourname.local, where **yourname** is your first name. Enter a DSRM password.  This password is used to recover the directory in case of error.  You would use it in production if things went terribly wrong.
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/domaindeployment.png)
+
+***
+
+7. After rebooting the system you can now login as your Domain Administrator with credentials in your Active Directory compared to your Local Administrator account where the credentials are stored on only that computer. 
+
+
+After installation and a lengthy reboot, you will find that your ad01 server's network configuration has changed somewhat.  Your DNS server now points to 127.0.0.1 (which is the local loopback adapter for ad01, i.e. it’s pointing back to itself), and DNS queries not handled locally are forwarded to fw01 which will in turn forward to its DNS Server. 
+
+*** 
+
+8. Currently, you cant ping fw01 using its name (i.e. you cant type "ping fw01-firstname", it'll only work if you use fw01-firstname's IP address). This means we have to make a DNS record for our server to look back on. Doing this will allow us to write "ping fw01-firstname" where our server will check it's records, find that fw01-firstname's record has an associated IP address of 10.0.5.2 and therefore ping this IP address. These records translate names such as google.com, amazon.com, etc. into IP addresses. 
+
+
+**Find and invoke DNS Manager from the Server Manager/DNS/AD01 context menu**
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/dnsmanager.png)
+
+
+**Find and expand the forward lookup zone for your new domain**
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/frwrdrcd.png)
+
+
+
