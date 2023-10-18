@@ -76,5 +76,9 @@ After installation and a lengthy reboot, you will find that your ad01 server's n
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/images/frwrdrcd.png)
 
+**You should have an entry for ad01.yourname.  This allows you to ping ad01 by hostname and/or domain name.  We are going to add an entry for fw01**
 
+**From the DNS Manager, select New Host (A or AAAA name):**
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/NEWRDOCE.png)
 
