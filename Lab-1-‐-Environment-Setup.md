@@ -6,7 +6,7 @@ In this lab we set up our vCenter environment so we can begin incorporating new 
 
 When configuring an environment you need to make sure each box has correct network adapter settings. You must specify whether or not a box is going to be set on your LAN or WAN. 
 
-1. Go to the settings page of your pfSense Firewall. Top right vertical dots "Actions" > "Edit Settings". Add a Network Adapter, put one on WAN and the other on your student LAN. 
+1. **TAKE A SNAPSHOT** Go to the settings page of your pfSense Firewall. Top right vertical dots "Actions" > "Edit Settings". Add a Network Adapter, put one on WAN and the other on your student LAN. 
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/images/fwsettings.png)
 
