@@ -96,3 +96,17 @@ Add a new zone:
 **Create a new PTR record from the A record of fw01-yourname and ad01-yourname by unchecking, applying checking the update PTR record check box, and re-applying fw01's properties from step 8**
 
 ***
+
+10. **Go to AD DS on the left menu, right click AD01-FIRSTNAME and click Active Directory Users and Computers. Under yourname.local > Users, right click and click New > User
+
+Create the User and make sure that password never expires
+
+In Users, right click your new user and add click Add to group. Add them to "Domain Admins" group. This will make this user have elevated privileges.  
+
+***
+
+11. In your workstation, change the network configuration settings' DNS to 10.0.5.5 (your ad01 IP address). This makes it so your workstation can resolve the names within your environment (in other words when you change this setting you'll be able to write "ping fw01-firstname" from your workstation). We're going to add the workstation to yourname.local domain. **MAKE SURE THERES A PTR RECORD FOR YOUR WORKSTATION IN AD01**
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/domainadd.png)
+
+
