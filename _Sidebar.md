@@ -42,19 +42,6 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/VLANs-in-Packet-Tracer">VLANs in Packet Tracer</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Building-a-WLAN">Building a WLAN</a></li>
 
-
-
-
-
-</ul>
-</details>
-<details>
-<summary>
-<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SEC-250">SEC-250</a>
-</summary>
-<ul> 
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Network-Connectivity-testing">firstlabgoeshere</a></li>
-
 </ul>
 </details>
 <details>
@@ -64,6 +51,17 @@
 <ul> 
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS255%E2%80%90Lab01">Environment Setup</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-3-%E2%80%90-Linux">Linux</a></li>
+
+
+</ul>
+</details>
+<details>
+<summary>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90255">NET-215</a>
+</summary>
+<ul> 
+<li><a href="LINKGOESHERE">Lab1</a></li>
+<li><a href="LINKGOESHERE">Lab2</a></li>
 
 
 
