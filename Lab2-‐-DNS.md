@@ -82,3 +82,17 @@ After installation and a lengthy reboot, you will find that your ad01 server's n
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/images/NEWRDOCE.png)
 
+**Add a reference to fw01, go ahead and check "Create associated (PTR) record"**
+
+***
+9. **When your host is added, the capability to resolve a host by its hostname is enabled.  The reverse is not true.  We cannot get a hostname by IP address until we create a reverse lookup zone.**
+
+Add a new zone: 
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/rvz.png)
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/lookupzone.png)
+
+**Create a new PTR record from the A record of fw01-yourname and ad01-yourname by unchecking, applying checking the update PTR record check box, and re-applying fw01's properties from step 8**
+
+***
