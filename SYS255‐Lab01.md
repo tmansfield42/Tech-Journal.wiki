@@ -119,4 +119,37 @@ Preferred DNS: 10.0.5.2
 
 ***
 
+7. Your workstation isn't connected to the internet currently, so you need to adjust your firewall settings in order to make this happen. You can do this through the webpage that pfSense sets up automatically on your LAN. If you type in your default gateway address into your browser (in this case 10.0.5.2) you can access this page. 
+
+
+username: admin
+
+password: pfsense
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/pfsenselogin.png)
+
+***
+**THE FOLLOWING ARE SCREENS WHICH MUST BE EDITED/CHANGED FROM DEFAULT VALUES, IF A PAGE IS NOT MENTIONED IT DOES NOT NEED TO BE CHANGED**
+
+
+Skip over the wizard and leave the setting checked to override the DNS server on PPP/WAN
+
+**System Wizard General Information**:
+
+Hostname: fw1-yourfirstname
+
+Domain: yourfirstname.local
+
+Primary DNS: 8.8.8.8
+
+***
+
+System Wizard:  Configure WAN Interface > **RFC1918 Networks**:  Uncheck "Block private networks from entering via WAN"
+
+***
+
+System / User Manager:  **Set Root Password** > Up to you. If you set it, then you need to remember it!
+
+
+
 
