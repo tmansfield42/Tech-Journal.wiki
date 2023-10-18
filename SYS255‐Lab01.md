@@ -84,3 +84,39 @@ When configuring an environment you need to make sure each box has correct netwo
 **When Finished, your pfSense main page should look similar to this:**
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/images/finishedpfsense.png)
+
+***
+
+**4. On your Workstation, change the network configuration so it's connected to the LAN and change the hostname to wks01-yourfirstname**
+
+-Open File Explorer
+
+-Right-click on “This PC”
+
+-Click “Properties”
+
+-Click on “Change Settings”
+
+-Click “Change” next to “To rename this computer…”
+
+-Then type: wks01-yourfirstname
+
+***
+
+5. You will need to set up a new local administrator account. Here are [specific instructions](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit?usp=sharing) on how to add a new local administrative user.
+
+***
+
+6. Go to **Control Panel > Network and Internet > Network Connections > Ethernet0 > Ethernet0 Status > Properties > Right Click IPv4 Properties** and make the following configuration changes:
+
+IP Address: 10.0.5.100
+
+Default Gateway: 10.0.5.2
+
+Preferred DNS: 10.0.5.2
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/ipv4config.png)
+
+***
+
+
