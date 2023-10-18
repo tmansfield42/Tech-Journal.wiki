@@ -142,14 +142,10 @@ Domain: yourfirstname.local
 
 Primary DNS: 8.8.8.8
 
-***
-
 System Wizard:  Configure WAN Interface > **RFC1918 Networks**:  Uncheck "Block private networks from entering via WAN"
-
-***
 
 System / User Manager:  **Set Root Password** > Up to you. If you set it, then you need to remember it!
 
+***
 
-
-
+Deliverables: https://docs.google.com/document/d/1cIGuKFrC5BFCWcviCWbZ2WUUa-VIlIV0WLeCmjHghqw/edit
