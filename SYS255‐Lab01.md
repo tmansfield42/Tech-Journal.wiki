@@ -13,6 +13,10 @@ When configuring an environment you need to make sure each box has correct netwo
 2. Power on the machine and once you reach the main menu you'll want to set up the network interfaces. Our interfaces should be assigned in the same order as they appeared in our VMWare configuration, namely the WAN should be associated with the first interface and the LAN should be associated with the second interface. 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/images/psfense.png)
 
+
+***
+
+
 **Select 1 to reassign Network Interfaces and follow the following steps:**
 
 -Do not configure VLANs now
@@ -28,6 +32,10 @@ When configuring an environment you need to make sure each box has correct netwo
 ![](https://github.com/tmansfield42/Tech-Journal/blob/images/interfaces.png)
 
 -When prompted to proceed, do so.
+
+
+***
+
 
 3. Next we'll want to set up the interfaces' IP addresses. To do so, follow these steps:
 
@@ -49,6 +57,7 @@ When configuring an environment you need to make sure each box has correct netwo
 
 -When asked about HTTP for the GUI, respond no (we want to use secure https)
 
+***
 
 -**Select 2 again to configure the other Interface's IP Address**
 
@@ -70,5 +79,8 @@ When configuring an environment you need to make sure each box has correct netwo
 
 -Do not revert to HTTP
 
+***
 
+**When Finished, your pfSense main page should look similar to this:**
 
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/finishedpfsense.png)
