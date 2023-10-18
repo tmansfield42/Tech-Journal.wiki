@@ -9,3 +9,23 @@ When configuring an environment you need to make sure each box has correct netwo
 1. Go to the settings page of your pfSense Firewall. Top right vertical dots "Actions" > "Edit Settings". Add a Network Adapter, put one on WAN and the other on your student LAN. 
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/images/fwsettings.png)
+
+2. Power on the machine and once you reach the main menu you'll want to set up the network interfaces. Our interfaces should be assigned in the same order as they appeared in our VMWare configuration, namely the WAN should be associated with the first interface and the LAN should be associated with the second interface. 
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/psfense.png)
+
+Select 1 to reassign Network Interfaces and follow the following steps:
+
+-Do not configure VLANs now
+
+-The WAN interface name should be changed to em0
+
+-The LAN interface name should be changed to em1
+
+-If prompted for an optional interface, just select <ENTER>
+
+-If successful, your interfaces should look like this:
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/images/interfaces.png)
+
+-When prompted to proceed, do so.
+
