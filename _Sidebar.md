@@ -58,6 +58,8 @@
 <details>
 <summary>
 <a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90265">SYS-265</a>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SNMP-Lab">SNMP</a></li>
+
 </summary>
 <ul> 
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Routing-and-Windows">Environment Setup</a></li>
