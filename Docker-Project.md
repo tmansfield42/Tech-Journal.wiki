@@ -18,7 +18,7 @@ as so:
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/main/thisisimportant.png)
 
-3. In this same directory, run ```docker-compose up -d``` **and ** ```docker ps``` to check if the process has run correctly. If so, go to docker01-michael:8085 and you should see the Monica setup page. 
+3. In this same directory, run ```docker-compose up -d``` **and** ```docker ps``` to check if the process has run correctly. If so, go to docker01-michael:8085 and you should see the Monica setup page. 
 
 4. Run this command once: ```docker-compose exec app php artisan setup:production```
 
