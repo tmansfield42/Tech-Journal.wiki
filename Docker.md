@@ -2,7 +2,7 @@
 
 The Docker lab focused on containerization using Docker on an Ubuntu 20.04 cloud server. The lab involved configuring network settings, installing Docker, running Docker containers, and deploying a WordPress instance using Docker Compose.
 ## 1. Configure system
-
+[00-installer-config.yaml](https://github.com/tmansfield42/Tech-Journal/commit/40ea61cb78f11a78b7a76f7eb4b99d45eac6f530)
 
 ## 2. Install Docker
 
