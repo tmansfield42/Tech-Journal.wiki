@@ -20,33 +20,16 @@ as so:
 
 In this same directory, run ```docker-compose up -d``` and ```docker ps``` to check if the process has run correctly. If so, go to docker01-michael:8085 and you should see the Monica setup page. 
 
-Follow the instructions on screen and enjoy Monica!
+Run this command once: ```docker-compose exec app php artisan setup:production```
 
 
-## Problems
+Once this is done, follow the instructions on the webpage and enjoy Monica!
+
+
+## Problems (resolved in guide)
 - Even after generating a 32 character key I kept getting an error when I went to my webpage telling me I was using an unsupported cipher. Using the command Monica gives you to generate this key ```echo -n 'base64:'; openssl rand -base64 32``` does NOT work. Every time this command is used, the key always has punctuation which is unsupported. 
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/main/doesntowrk.png)
 
 
-## Advanced GitHub Usage
-- Working with GitHub API
-- Customizing GitHub workflows with GitHub Actions
-- Implementing GitHub Apps and webhooks
-- Managing large repositories efficiently
-- Exploring GitHub Enterprise for enterprise-level solutions
 
-## Case Studies and Use Cases
-- Success stories of organizations leveraging GitHub effectively
-- Real-world examples of open-source projects thriving on GitHub
-- Lessons learned from using GitHub in various development scenarios
-
-## Conclusion
-- Recap of key takeaways
-- Encouragement to explore GitHub further
-- Importance of documenting and sharing knowledge within the tech community
-
-## References
-- Links to relevant documentation
-- Additional resources for learning GitHub
-- Citation of any external sources used in the tech journal
