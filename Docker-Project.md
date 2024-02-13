@@ -10,7 +10,7 @@ Have a machine capable of pulling docker images from the web. Follow [my Docker 
 
 
 ## Guide
-edit the ```docker-compose.yml``` file and paste my edited monica [docker-compose.yml](https://github.com/tmansfield42/Tech-Journal/blob/main/Monica-docker) file in there.
+Edit the ```docker-compose.yml``` file and paste my edited monica [docker-compose.yml](https://github.com/tmansfield42/Tech-Journal/blob/main/Monica-docker) file in there.
 
 You may need to change the APP_KEY: If this is the case, use [Norton's password generator](https://my.norton.com/extspa/passwordmanager?path=pwd-gen) (or any 32-char key generator). Set the length to 32 and exclude punctuation. 
 
@@ -18,13 +18,14 @@ as so:
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/main/thisisimportant.png)
 
+In this same directory, run ```docker-compose up -d``` and ```docker ps``` to check if the process has run correctly. If so, go to docker01-michael:8085 and you should see the Monica setup page. 
 
-## Best Practices for Using GitHub
-- Branching strategies (e.g., GitFlow)
-- Writing descriptive commit messages
-- Utilizing project boards and milestones
-- Integrating with other tools (e.g., Slack, Trello)
-- Security practices (e.g., managing access permissions, enabling two-factor authentication)
+Follow the instructions on screen and enjoy Monica!
+
+
+## Problems
+- Even after generating a 32 character key I kept getting an error when I went to my webpage telling me I was using an unsupported cipher. Using the command Monica gives you to generate this key ```echo -n 'base64:'; openssl rand -base64 32``` does NOT work. 
+
 
 ## Advanced GitHub Usage
 - Working with GitHub API
