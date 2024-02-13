@@ -1,5 +1,7 @@
 # Monica - Docker Hub 
 
+Find Monica's image on the Docker hub [here](https://hub.docker.com/_/monica)
+
 ## Introduction
 Monica is an open source personal relationship management system to organize the interactions with your loved ones.
 
