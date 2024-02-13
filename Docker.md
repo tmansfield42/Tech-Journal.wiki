@@ -23,8 +23,8 @@ The Docker lab focused on containerization using Docker on an Ubuntu 20.04 cloud
 ```sudo chmod +x /usr/local/bin/docker-compose``` 
 
 3. Configure Docker
-Once Docker is installed, you can start configuring it for your lab. [This involves downloading Docker images and running Docker containers](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
-
+```aa``` 
+```aa``` 
 4. Set Up Networking
 You’ll also need to set up networking for your Docker containers. [This can be done using Docker’s built-in networking features](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
 
