@@ -42,17 +42,25 @@ The Docker lab focused on containerization using Docker on an Ubuntu 20.04 cloud
 ```docker-compose ps``` 
 
 
-5. Create a Dockerfile
-[A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
 
-6. Build and Run Docker Containers
-[With your Dockerfile, you can then build your Docker image and run it as a container](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
+# 4. Common Docker Commands
+**docker-compose up -d: Starts Docker containers defined in the docker-compose.yaml file in detached mode.**
 
-7. Docker Commands
-[Familiarize yourself with common Docker commands such as docker pull, docker run, and docker ps](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
+**docker run: Runs a Docker container.**
 
-8. Set Up Jupyter Notebook Server
-[If you’re planning to do data science work, you might want to set up a Jupyter Notebook server using Docker](https://www.dataquest.io/blog/docker-data-science/)[3](https://www.dataquest.io/blog/docker-data-science/).
+**docker-compose ps: Lists containers managed by Docker Compose.**
 
-9. Understand Sudo Users
-[In Ubuntu, users are added to the sudo group, while in CentOS, users are added to the wheel group](https://i12bretro.github.io/tutorials/0467.html)[4](https://i12bretro.github.io/tutorials/0467.html).
+**docker ps: Lists running containers.**
+
+**docker stop [container_name]: Stops a running container.**
+
+**docker run -d -P training/webapp python app.py: Runs a container in detached mode and publishes exposed ports.**
+
+
+# 5. Adding a user to superuser group 
+
+In Ubuntu this works a little differently than Centos 7. The superuser group which I've been used to is ```wheel``` but for Ubuntu it's ```sudo``` which honestly makes more sense. Doing this allows a named user to use the sudo feature in linux. 
+
+# 6. Conclusion
+
+This lab was really hard for me to complete. It has easily been the longest lab simply because I made so many mistakes. This documentation cuts all the fat and leaves just the juicy parts. If I were to redo this lab I could follow this tech journal and get it done in 15 minutes. 
