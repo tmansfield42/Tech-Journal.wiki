@@ -30,9 +30,11 @@ The Docker lab focused on containerization using Docker on an Ubuntu 20.04 cloud
 
 ```nano index.html``` 
 
-[the index.html in question](https://github.com/tmansfield42/Tech-Journal/blob/main/wrdpressindex.html)
+[index.html](https://github.com/tmansfield42/Tech-Journal/blob/main/wrdpressindex.html)
 
 ```nano docker-compose.yml``` 
+
+[docker-compose.yml](https://github.com/tmansfield42/Tech-Journal/blob/main/docker-compose)
 
 
 4. Set Up Networking
