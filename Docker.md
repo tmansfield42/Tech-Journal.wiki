@@ -37,8 +37,10 @@ The Docker lab focused on containerization using Docker on an Ubuntu 20.04 cloud
 [docker-compose.yml](https://github.com/tmansfield42/Tech-Journal/blob/main/docker-compose)
 
 
-4. Set Up Networking
-You’ll also need to set up networking for your Docker containers. [This can be done using Docker’s built-in networking features](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
+```docker-compose up -d``` 
+
+```docker-compose ps``` 
+
 
 5. Create a Dockerfile
 [A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
