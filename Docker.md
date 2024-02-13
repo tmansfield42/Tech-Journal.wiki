@@ -27,7 +27,7 @@ The Docker lab focused on containerization using Docker on an Ubuntu 20.04 cloud
 
 ```cd ~/wrdpress``` 
 
-```nano index.html``` 
+```nano [index.html](https://github.com/tmansfield42/Tech-Journal/blob/main/wrdpressindex.html)``` 
 4. Set Up Networking
 You’ll also need to set up networking for your Docker containers. [This can be done using Docker’s built-in networking features](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
 
