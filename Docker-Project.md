@@ -24,7 +24,9 @@ Follow the instructions on screen and enjoy Monica!
 
 
 ## Problems
-- Even after generating a 32 character key I kept getting an error when I went to my webpage telling me I was using an unsupported cipher. Using the command Monica gives you to generate this key ```echo -n 'base64:'; openssl rand -base64 32``` does NOT work. 
+- Even after generating a 32 character key I kept getting an error when I went to my webpage telling me I was using an unsupported cipher. Using the command Monica gives you to generate this key ```echo -n 'base64:'; openssl rand -base64 32``` does NOT work. Every time this command is used, the key always has punctuation which is unsupported. 
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/main/doesntowrk.png)
 
 
 ## Advanced GitHub Usage
