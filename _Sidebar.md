@@ -8,11 +8,10 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Popping-Shells">Popping Shells</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Backdoor-Programs">Backdoor Programs</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Data-Exfiltration">Data Exfiltration</a></li>
-
-
-
 </ul>
 </details>
+
+
 <details>
 <summary>
 <a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS-140">SYS-140</a>
@@ -52,20 +51,22 @@
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-1-%E2%80%90-Environment-Setup">Environment Setup</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab2-%E2%80%90-DNS">DNS + ADDS</a></li>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-3-%E2%80%90-Linux">Linux</a></li>
-
 </ul>
 </details>
+
+
+
+
 <details>
 <summary>
 <a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90265">SYS-265</a>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SNMP-Lab">SNMP</a></li>
-
 </summary>
-<ul> 
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Routing-and-Windows">Environment Setup</a></li>
+<ul>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SNMP-Lab">SNMP</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Docker">Docker</a></li>
 
-
-
+</ul>
+</details>
 
 
 
