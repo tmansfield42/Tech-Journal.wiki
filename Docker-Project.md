@@ -9,14 +9,9 @@ Monica is an open source personal relationship management system to organize the
 Have a machine capable of pulling docker images from the web. Follow [my Docker guide](https://github.com/tmansfield42/Tech-Journal/wiki/Docker) for help.
 
 
-## GitHub Features and Functionality
-- Collaboration tools:
-  - Pull requests
-  - Forking repositories
-  - Issue tracking
-- GitHub Actions for continuous integration/continuous deployment (CI/CD)
-- GitHub Pages for hosting websites
-- Insights and analytics for repository activity
+## Guide
+
+https://github.com/tmansfield42/Tech-Journal/blob/main/Monica-docker
 
 ## Best Practices for Using GitHub
 - Branching strategies (e.g., GitFlow)
