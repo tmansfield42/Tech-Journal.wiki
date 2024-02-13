@@ -10,20 +10,20 @@ Have a machine capable of pulling docker images from the web. Follow [my Docker 
 
 
 ## Guide
-Edit the ```docker-compose.yml``` file and paste my edited monica [docker-compose.yml](https://github.com/tmansfield42/Tech-Journal/blob/main/Monica-docker) file in there.
+1. Edit the ```docker-compose.yml``` file and paste my edited monica [docker-compose.yml](https://github.com/tmansfield42/Tech-Journal/blob/main/Monica-docker) file in there.
 
-You may need to change the APP_KEY: If this is the case, use [Norton's password generator](https://my.norton.com/extspa/passwordmanager?path=pwd-gen) (or any 32-char key generator). Set the length to 32 and exclude punctuation. 
+2. You may need to change the APP_KEY: If this is the case, use [Norton's password generator](https://my.norton.com/extspa/passwordmanager?path=pwd-gen) (or any 32-char key generator). Set the length to 32 and exclude punctuation. 
 
 as so:
 
 ![](https://github.com/tmansfield42/Tech-Journal/blob/main/thisisimportant.png)
 
-In this same directory, run ```docker-compose up -d``` and ```docker ps``` to check if the process has run correctly. If so, go to docker01-michael:8085 and you should see the Monica setup page. 
+3. In this same directory, run ```docker-compose up -d``` and ```docker ps``` to check if the process has run correctly. If so, go to docker01-michael:8085 and you should see the Monica setup page. 
 
-Run this command once: ```docker-compose exec app php artisan setup:production```
+4. Run this command once: ```docker-compose exec app php artisan setup:production```
 
 
-Once this is done, follow the instructions on the webpage and enjoy Monica!
+5. Once this is done, follow the instructions on the webpage and enjoy Monica!
 
 
 ## Problems (resolved in guide)
