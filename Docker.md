@@ -22,12 +22,19 @@ The Docker lab focused on containerization using Docker on an Ubuntu 20.04 cloud
 
 ```sudo chmod +x /usr/local/bin/docker-compose``` 
 
-3. Configure Docker
+# 3. Configure Docker
+
 ```mkdir ~/wrdpress``` 
 
 ```cd ~/wrdpress``` 
 
-```nano [index.html](https://github.com/tmansfield42/Tech-Journal/blob/main/wrdpressindex.html)``` 
+```nano index.html``` 
+
+[the index.html in question](https://github.com/tmansfield42/Tech-Journal/blob/main/wrdpressindex.html)
+
+```nano docker-compose.yml``` 
+
+
 4. Set Up Networking
 You’ll also need to set up networking for your Docker containers. [This can be done using Docker’s built-in networking features](https://docs.docker.com/get-started/)[1](https://docs.docker.com/get-started/).
 
