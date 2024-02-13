@@ -1,5 +1,11 @@
 Documentation, notes, and more from my classes!
 
+# Projects
+
+[Monica Docker ](https://github.com/tmansfield42/Tech-Journal/wiki/Docker-Project)
+
+[Simulated Kelogger Attack](https://docs.google.com/document/d/1xgcQfHvn-zZx1pgiGlmD68NAUMGga55DfbJGeN2RESE/edit?usp=sharing)
+
 # Freshman Year
 [SEC-110  -   Cybersecurity Fundamentals](https://github.com/tmansfield42/Tech-Journal/wiki/SEC-110-01)
 
