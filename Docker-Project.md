@@ -10,8 +10,14 @@ Have a machine capable of pulling docker images from the web. Follow [my Docker 
 
 
 ## Guide
+edit the ```docker-compose.yml``` file and paste my edited monica [docker-compose.yml](https://github.com/tmansfield42/Tech-Journal/blob/main/Monica-docker) file in there.
 
-https://github.com/tmansfield42/Tech-Journal/blob/main/Monica-docker
+You may need to change the APP_KEY: If this is the case, use Norton's password generator (or any 32-char key generator). Set the length to 32 and exclude punctuation. 
+
+as so:
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/main/thisisimportant.png)
+
 
 ## Best Practices for Using GitHub
 - Branching strategies (e.g., GitFlow)
