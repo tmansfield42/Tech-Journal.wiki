@@ -39,4 +39,6 @@ as so:
 ![](https://github.com/tmansfield42/Tech-Journal/blob/main/doesntowrk.png)
 
 
+- All other problems were a result of using an incorrectly formatted docker-compose.yml file. I'll include Monica's page [here](https://hub.docker.com/_/monica) for assistance 
+
 
