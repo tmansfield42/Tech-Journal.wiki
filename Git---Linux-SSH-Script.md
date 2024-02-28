@@ -12,17 +12,11 @@ Centos7 - ```yum install git```
 
 Windows - [here](https://git-scm.com/download/win)
 
-### Installing Git on Windows
-- Installation process for Git on a Windows environment.
-- GUI installation guide.
-- Verifying Git installation on Windows.
-
 ## GitHub Configuration
 
 ### Generating Personal Access Tokens
-- Overview of GitHub's developer settings.
-- Steps to generate personal access tokens.
-- Best practices for token usage.
+
+Go [here](https://github.com/settings/tokens) OR navigate yourself to github.com > Account Settings > Developer Settings > Personal Access Tokens > Tokens (classic)
 
 ## Git Essentials
 
