@@ -37,6 +37,10 @@ This will be used as your password when you run the command ```git push``` and a
 
 ```git push``` - You will be prompted to login here. Use the generated token from previous steps. This finalizes the git commit command.
 
+```git clone https://github.com/YourRepoHere/``` - clones a github repository to your computer. 
+
+```git pull``` pulls 
+
 ### Cloning GitHub Repositories
 - Step-by-step guide on cloning repositories from GitHub.
 - Understanding repository URLs and cloning options.
