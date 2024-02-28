@@ -26,8 +26,10 @@ This will be used as your password when you run the command ```git push``` and a
 ## Git Essentials
 
 ### Basic Git Commands
-- Explanation of `git add`, `git commit`, and `git push` commands.
-- Practical examples of using these commands.
+
+```git add .```  - adds what you have currently into what WILL be committed then pushed to github
+```git commit -m "input message here"``` - commits what you added to github with a message, basically gets it ready to be pushed onto official github
+```git push``` - You will be prompted to login here. Use the generated token from previous steps. This finalizes the commit 
 
 ### Cloning GitHub Repositories
 - Step-by-step guide on cloning repositories from GitHub.
