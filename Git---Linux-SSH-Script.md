@@ -5,10 +5,12 @@ In this lab, we set up and used Git, GitHub, and SSH. Outlined here are the step
 
 ## Setting Up Git
 
-### Installing Git on Linux
+### Installing Git 
 Ubuntu - ```apt install git```
 
 Centos7 - ```yum install git```
+
+Windows - [here](https://git-scm.com/download/win)
 
 ### Installing Git on Windows
 - Installation process for Git on a Windows environment.
