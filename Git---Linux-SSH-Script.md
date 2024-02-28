@@ -18,6 +18,11 @@ Windows - [here](https://git-scm.com/download/win)
 
 Go [here](https://github.com/settings/tokens) OR navigate yourself to github.com > Account Settings > Developer Settings > Personal Access Tokens > Tokens (classic)
 
+
+Generate a token and DO NOT LOSE IT !! (very important)
+
+This will be used as your password when you run the command ```git push``` and are prompted to login.
+
 ## Git Essentials
 
 ### Basic Git Commands
