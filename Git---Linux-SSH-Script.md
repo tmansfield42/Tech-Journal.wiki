@@ -41,23 +41,18 @@ This will be used as your password when you run the command ```git push``` and a
 
 ```git pull``` pulls any new edits to the repository that you have cloned
 
-### Cloning GitHub Repositories
-- Step-by-step guide on cloning repositories from GitHub.
-- Understanding repository URLs and cloning options.
 
-### Pulling Repositories on Other Computers
-- Instructions for pulling repositories on different computers.
-- Ensuring synchronization across multiple devices.
-
-## Secure Communication with SSH
+## SSH
 
 ### Generating RSA Key Pair
-- Explanation of RSA key pair generation.
-- Key considerations in key generation process.
+```ssh-keygen -t rsa -C "sys265"```
 
-### Enabling Passwordless SSH Login
-- Creating a script to facilitate passwordless SSH login.
-- Enhancing security through SSH key authentication.
+no password
+
+### creating passwordless user
+- Copy my [secure-ssh.sh](https://github.com/tmansfield42/Tech-Journal/blob/main/SYS265/linux/centos7/secure-ssh.sh) bash script
+
+you run this by typing ```sudo bash secure-ssh.sh```
 
 ## Conclusion
 In this tech journal, we have covered the foundational aspects of utilizing Git, GitHub, and SSH for cybersecurity tasks. From installation to advanced configuration, each step contributes to a more secure and efficient workflow in managing code repositories and facilitating secure communication. By following the outlined procedures, practitioners can enhance their cybersecurity practices and streamline their development processes.
