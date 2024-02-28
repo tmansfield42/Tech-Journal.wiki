@@ -1,4 +1,4 @@
-# Cybersecurity Tech Journal
+# Git Linux SSH Script
 
 ## Introduction
 In this lab, we set up and used Git, GitHub, and SSH. Outlined here are the steps to install Git on both Linux and Windows, generate personal access tokens on GitHub's developer settings, and use Git commands. We also cloned GitHub repositories, pulled repositories on different computers and lastly created a script to allow for a passwordless SSH login.
@@ -6,9 +6,9 @@ In this lab, we set up and used Git, GitHub, and SSH. Outlined here are the step
 ## Setting Up Git
 
 ### Installing Git on Linux
-- Steps to install Git on a Linux system.
-- Command-line instructions for installation.
-- Verifying the installation.
+Ubuntu - ```apt install git```
+
+Centos7 - ```yum install git```
 
 ### Installing Git on Windows
 - Installation process for Git on a Windows environment.
