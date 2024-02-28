@@ -28,7 +28,13 @@ This will be used as your password when you run the command ```git push``` and a
 ### Basic Git Commands
 
 ```git add .```  - adds what you have currently into what WILL be committed then pushed to github
+
+```git config user.email``` - add your github email here
+
+```git config user.name``` - add your github username here. For me that was tmansfield42
+
 ```git commit -m "input message here"``` - commits what you added to github with a message, basically gets it ready to be pushed onto official github
+
 ```git push``` - You will be prompted to login here. Use the generated token from previous steps. This finalizes the git commit command.
 
 ### Cloning GitHub Repositories
