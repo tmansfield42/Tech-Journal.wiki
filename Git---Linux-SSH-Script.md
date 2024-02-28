@@ -39,7 +39,7 @@ This will be used as your password when you run the command ```git push``` and a
 
 ```git clone https://github.com/YourRepoHere/``` - clones a github repository to your computer. 
 
-```git pull``` pulls 
+```git pull``` pulls any new edits to the repository that you have cloned
 
 ### Cloning GitHub Repositories
 - Step-by-step guide on cloning repositories from GitHub.
