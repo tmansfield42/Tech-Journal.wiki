@@ -1,7 +1,7 @@
 # Cybersecurity Tech Journal
 
 ## Introduction
-In this tech journal, we document our journey in setting up and utilizing Git, GitHub, and SSH for cybersecurity-related tasks. We outline the steps taken to install Git on both Linux and Windows, generate personal access tokens on GitHub's developer settings, and utilize essential Git commands. Furthermore, we delve into the process of cloning GitHub repositories, pulling repositories on different computers, generating RSA key pairs, and creating scripts to enable passwordless SSH login.
+In this lab, we set up and used Git, GitHub, and SSH. Outlined here are the steps to install Git on both Linux and Windows, generate personal access tokens on GitHub's developer settings, and use Git commands. We also cloned GitHub repositories, pulled repositories on different computers and lastly created a script to allow for a passwordless SSH login.
 
 ## Setting Up Git
 
