@@ -54,5 +54,3 @@ no password
 
 you run this by typing ```sudo bash secure-ssh.sh```
 
-## Conclusion
-In this tech journal, we have covered the foundational aspects of utilizing Git, GitHub, and SSH for cybersecurity tasks. From installation to advanced configuration, each step contributes to a more secure and efficient workflow in managing code repositories and facilitating secure communication. By following the outlined procedures, practitioners can enhance their cybersecurity practices and streamline their development processes.
