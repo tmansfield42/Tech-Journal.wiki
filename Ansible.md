@@ -57,3 +57,7 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 - ```New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force```
 
+
+### OpenSSH Not Downloading - FIXED
+
+- Ensure Windows Update Service is enabled and running, then proceed to download OpenSSH Server through Apps & features > Manage optional features > Add a feature > OpenSSH Server
