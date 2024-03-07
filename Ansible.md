@@ -1,7 +1,7 @@
 # Ansible Automation Lab Journal
 
 ## Introduction
-In this lab journal, we document the process of setting up Ansible for automation tasks, preparing Linux and Windows hosts for automation, and managing Ansible-specific configuration files and playbooks. We detail the commands used to install Ansible on the controller, configure hosts, and upload necessary files for efficient automation.
+In this lab journal, we document the process of setting up Ansible for automation tasks, preparing Linux and Windows hosts for automation, and managing Ansible-specific configuration files and playbooks. In here are commands used to install Ansible on the controller, configure hosts, and necessary files for automation.
 
 ## Installing Ansible
 
