@@ -25,6 +25,11 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 ## Installing Ansible
 
+On controller-yourname type
+
+```sudo apt install ansible sshpass python3-paramiko```
+
+
 ### Installing Ansible on the Controller
 - Step-by-step guide to installing Ansible on the controller machine.
 - Command-line instructions for installation on various operating systems.
