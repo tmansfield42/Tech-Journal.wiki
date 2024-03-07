@@ -57,5 +57,3 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 - ```New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force```
 
-## Conclusion
-In this lab journal, we have documented the process of setting up Ansible for automation tasks, preparing both Linux and Windows hosts, and managing Ansible configuration files and playbooks. By following the outlined procedures, practitioners can streamline their automation workflows and effectively manage infrastructure through Ansible.
