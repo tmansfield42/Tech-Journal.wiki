@@ -5,14 +5,16 @@ In this lab journal, we document the process of setting up Ansible for automatio
 
 ## Differences in adding users
 
-Ubuntu - 
+**Ubuntu** - 
+
 ```adduser <user>```
 
 ```usermod -aG sudo <user>```
 
-CentOS 7 & Rocky -
+**CentOS 7 & Rocky** -
 
 ```useradd <user>```
+
 ```usermod -aG wheel <user>```
 
 
