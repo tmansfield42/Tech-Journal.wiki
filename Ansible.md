@@ -31,7 +31,7 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 ## Preparing Hosts for Automation
 
-- ```ssh-keygen -t rsa -C "sys265"``` - **Generates an RSA keypair. Make sure to include a passphrase for this lab**
+- ```ssh-keygen -t rsa -C "sys265"``` - **Generates an RSA keypair. Make sure to include a passphrase for this lab.** Do this on controller-firstname
 
 - ```ssh-copy-id user@hostname.example.com``` - **Copies the public key over to ansible1 and ansible2 machines**
 
@@ -39,23 +39,10 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 - ```ssh-add -t 14400``` -  **Adds a lifetime of 14400 seconds to not have to use RSA passphrase**
 
-
-
-### Linux Host Preparation
-- Instructions for preparing Linux hosts for automation.
-- Configuration steps for SSH and user setup.
-- Verification of connectivity between controller and Linux hosts.
-
-### Windows Host Preparation
-- Steps to prepare Windows hosts for automation.
-- Configuration requirements for WinRM and user setup.
-- Ensuring connectivity between controller and Windows hosts.
-
 ## Managing Ansible Configuration Files and Playbooks
 
 ### Uploading Configuration Files
-- Guidance on uploading Ansible configuration files to the controller.
-- Highlighting essential configuration parameters.
+
 
 ### Linking Playbooks
 - Instructions for uploading and linking Ansible playbooks.
