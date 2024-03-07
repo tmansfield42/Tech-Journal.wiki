@@ -18,6 +18,11 @@ In this lab journal, we document the process of setting up Ansible for automatio
 ```usermod -aG wheel <user>```
 
 
+**Create users 'deployer' on all systems with the same password, I used 'ansible' for the password.**
+
+refer to my 00-installer-config.yml file for Ubuntu setup, CentOS & Rocky just uses nmtui for network setup.
+
+
 ## Installing Ansible
 
 ### Installing Ansible on the Controller
