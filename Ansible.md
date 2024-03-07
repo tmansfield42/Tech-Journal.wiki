@@ -43,6 +43,7 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 ### Uploading Configuration Files
 
+- [7zip & Firefox](https://github.com/tmansfield42/Tech-Journal/blob/main/SYS265/windows_software.yml)
 
 ### Linking Playbooks
 - Instructions for uploading and linking Ansible playbooks.
