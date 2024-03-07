@@ -47,7 +47,7 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 - [Notepad++](https://github.com/tmansfield42/Tech-Journal/blob/main/SYS265/download_np.yml)
 
-- If windows' chocolatey doesn't exist on your system (i.e. cannot find choco.exe) you can manually download it on each Windows system by typing: 
+- If [windows' chocolatey](https://chocolatey.org/install) doesn't exist on your system (i.e. cannot find choco.exe) you can manually download it on each Windows system by typing: 
 
 ```Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))```
 
