@@ -45,6 +45,8 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 - [7zip & Firefox](https://github.com/tmansfield42/Tech-Journal/blob/main/SYS265/windows_software.yml)
 
+- [Notepad++](https://github.com/tmansfield42/Tech-Journal/blob/main/SYS265/download_np.yml)
+
 ### Linking Playbooks
 - Instructions for uploading and linking Ansible playbooks.
 - Explanation of playbook structure and syntax.
