@@ -20,7 +20,7 @@ In this lab journal, we document the process of setting up Ansible for automatio
 
 **Create users 'deployer' on all systems with the same password, I used 'ansible' for the password.**
 
-refer to my 00-installer-config.yml file for Ubuntu setup, CentOS & Rocky just uses nmtui for network setup.
+refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Journal/blob/main/SYS265/docker01/00-installer-config.yaml) file for Ubuntu setup, CentOS & Rocky just uses nmtui for network setup.
 
 
 ## Installing Ansible
