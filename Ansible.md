@@ -25,17 +25,21 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 ## Installing Ansible
 
-On controller-yourname type
+**On controller-yourname type:**
 
 ```sudo apt install ansible sshpass python3-paramiko```
 
-
-### Installing Ansible on the Controller
-- Step-by-step guide to installing Ansible on the controller machine.
-- Command-line instructions for installation on various operating systems.
-- Verifying Ansible installation.
-
 ## Preparing Hosts for Automation
+
+- ```ssh-keygen -t rsa -C "sys265"``` - **Generates an RSA keypair. Make sure to include a passphrase for this lab**
+
+- ```ssh-copy-id user@hostname.example.com``` - **Copies the public key over to ansible1 and ansible2 machines**
+
+- ```eval $(ssh-agent)``` - **Tests to see if ssh-agent is running, and if not, it will run it.**
+
+- ```ssh-add -t 14400``` -  **Adds a lifetime of 14400 seconds to not have to use RSA passphrase**
+
+
 
 ### Linux Host Preparation
 - Instructions for preparing Linux hosts for automation.
