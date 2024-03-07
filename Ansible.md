@@ -3,6 +3,19 @@
 ## Introduction
 In this lab journal, we document the process of setting up Ansible for automation tasks, preparing Linux and Windows hosts for automation, and managing Ansible-specific configuration files and playbooks. In here are commands used to install Ansible on the controller, configure hosts, and necessary files for automation.
 
+## Differences in adding users
+
+Ubuntu - 
+```adduser <user>```
+
+```usermod -aG sudo <user>```
+
+CentOS 7 & Rocky -
+
+```useradd <user>```
+```usermod -aG wheel <user>```
+
+
 ## Installing Ansible
 
 ### Installing Ansible on the Controller
