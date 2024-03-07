@@ -51,10 +51,11 @@ refer to my [00-installer-config.yaml](https://github.com/tmansfield42/Tech-Jour
 
 ```Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))```
 
-### Linking Playbooks
-- Instructions for uploading and linking Ansible playbooks.
-- Explanation of playbook structure and syntax.
-- Examples of playbook usage for common automation tasks.
+### Setting Powershell to be the Default Shell for SSH
+
+- ```Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true```
+
+- ```New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force```
 
 ## Conclusion
 In this lab journal, we have documented the process of setting up Ansible for automation tasks, preparing both Linux and Windows hosts, and managing Ansible configuration files and playbooks. By following the outlined procedures, practitioners can streamline their automation workflows and effectively manage infrastructure through Ansible.
