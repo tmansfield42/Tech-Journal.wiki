@@ -12,3 +12,10 @@
 
 ### Searching the Event Log using PowerShell
 ```Get-EventLog -LogName System -Source "Application Management Group Policy" -Message "*Putty*" | Format-List *```
+
+
+
+# How to do file share 
+
+
+LOOLOOLOL IDK!!! 
