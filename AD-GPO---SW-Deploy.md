@@ -1,4 +1,4 @@
-# Useful Commands
+# Commands used 
 ### Creating an OU via PowerShell
 ```New-ADOrganizationalUnit -Name "Software Deploy" -Path "DC=michael,DC=local"```
 
