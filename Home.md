@@ -6,6 +6,8 @@ Documentation, notes, and more from my classes!
 
 [Simulated Kelogger Attack](https://docs.google.com/document/d/1xgcQfHvn-zZx1pgiGlmD68NAUMGga55DfbJGeN2RESE/edit?usp=sharing)
 
+[Ceph Network Management](https://docs.google.com/document/d/1EwDoeQkLZeISpVi4aPV9rSVrDNFlZAcPXwlYm8m8vok/edit?usp=sharing)
+
 # Freshman Year
 [SEC-110  -   Cybersecurity Fundamentals](https://github.com/tmansfield42/Tech-Journal/wiki/SEC-110-01)
 
