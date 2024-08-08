@@ -31,3 +31,6 @@ I also deleted the driver completely to see if the one from HP would work and it
 ---
 
 Now my laptop works like normal!
+
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/main/emoji-transparent-thumbs-up-3-1339235002.png)
