@@ -7,7 +7,9 @@ I recently purchased a new laptop from HP for my latter half of my college caree
 1. First, I went into the **Device Manager** and checked to see if my system recognized the hardware that I knew for a fact was there because during my time using linux, I was able to connect to the internet. I scrolled to Network adapters and saw a lot of different WAN miniports which I wasn't sure what they did. I continued scrolling to check the "Other Devices" tab and that's where I found the problem; Network Controller was listed and had a driver that was missing as in the image here. ![](https://github.com/tmansfield42/Tech-Journal/blob/main/drivernotfound.png)
 
 
-2. Right click the Network Controller > Properties > Details using the drop down menu labeled "Property" and scroll to "Hardware ids" ![](https://github.com/tmansfield42/Tech-Journal/blob/main/hardwareids.png)
+2. Right click the Network Controller > Properties > Details using the drop down menu labeled "Property" and scroll to "Hardware ids" 
+
+![](https://github.com/tmansfield42/Tech-Journal/blob/main/hardwareids.png)
 
 3. Here, you can find the Vendor ID & Device ID (along with more but that doesn't matter now). Vendor id can be labeled as VEN or VID and device is labeled as DEV. I had four entries and they looked like this: 
 
