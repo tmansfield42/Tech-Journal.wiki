@@ -27,7 +27,7 @@ Documentation, notes, and more from my classes!
 
 # Junior Year
 
-N/A
+[NET-330  -  Network Design](https://github.com/tmansfield42/Tech-Journal/wiki/Simple-Hardware-Lab)
 
 # Senior Year
 
