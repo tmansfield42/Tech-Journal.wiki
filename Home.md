@@ -29,6 +29,8 @@ Documentation, notes, and more from my classes!
 
 [NET-330  -  Network Design](https://github.com/tmansfield42/Tech-Journal/wiki/NET%E2%80%90330)
 
+[SYS-360  -  Cloud Administration & Deployment](https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90360-Cloud-Admin)
+
 # Senior Year
 
 N/A
