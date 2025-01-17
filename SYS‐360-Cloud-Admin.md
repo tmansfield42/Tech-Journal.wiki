@@ -1,1 +1,1 @@
-[Accessing Sandbox](https://github.com/tmansfield42/Tech-Journal/wiki/Accessing-EC2-Box)
+[Accessing EC2 Box](https://github.com/tmansfield42/Tech-Journal/wiki/Accessing-EC2-Box)
