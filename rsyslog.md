@@ -1,0 +1,1 @@
+rsyslog tech journal entry... will be completed Wednesday 1/29 (I am on break)
