@@ -1,1 +1,1 @@
-Labs go here!
+[Routing and DMZ](https://github.com/tmansfield42/Tech-Journal/wiki/Routing-and-DMZ)
