@@ -31,6 +31,8 @@ Documentation, notes, and more from my classes!
 
 [SYS-360  -  Cloud Administration & Deployment](https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90360-Cloud-Admin)
 
+[SEC-350  -  Enterprise and Network Security Controls](https://github.com/tmansfield42/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-and-Network-Security-Controls)
+
 # Senior Year
 
 N/A
