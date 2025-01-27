@@ -31,3 +31,14 @@ Step 4: Confirm if running
 ```netstat -tupan | grep 514```
 
 ## Client
+
+Step 1: Confirm if rsyslog is installed, if not then install
+
+```sudo yum install rsyslog```
+
+Step 2: Add a custom config
+
+```sudo nano /etc/rsyslog.d/sec350.conf``` add **user.notice @172.16.50.0.5** where the IP is the rsyslog server
+
+```systemctl restart rsyslog```
+
