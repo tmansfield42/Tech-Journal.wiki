@@ -42,3 +42,12 @@ Step 2: Add a custom config
 
 ```systemctl restart rsyslog```
 
+Step 3: Test to see if rsyslog Client & Server are working properly
+
+```logger -t test testphrasegoeshere```
+
+**On rsyslog server**
+
+```sudo tail -f /var/log/messages```
+
+
