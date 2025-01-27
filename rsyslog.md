@@ -13,3 +13,21 @@ Step 1: Configure the firewall to allow UDP & TCP traffic through port 514
 ```firewall-cmd --reload```
 
 ```firewall-cmd --list-all```
+
+Step 2: Install rsyslog if it isnt running
+
+```systemctl status rsyslog```
+
+```yum install -y rsyslog```
+
+Step 3: Edit the config file
+
+```sudo nano /etc/rsyslog.conf```
+
+UNCOMMENT THE **input(type="imtcp" port=514)** FOR BOTH TCP & UDP LINES
+
+Step 4: Confirm if running
+
+```netstat -tupan | grep 514```
+
+## Client
