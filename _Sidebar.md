@@ -38,7 +38,7 @@
 </details>
 <details>
 <summary>
-<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90255">SYS-255</a>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/Junior-Year">Junior Year</a>
 </summary>
 <ul> 
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-1-%E2%80%90-Environment-Setup">Environment Setup</a></li>
