@@ -1,13 +1,13 @@
 [Home](https://github.com/tmansfield42/Tech-Journal/wiki)
 <details>
 <summary>
-<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SEC-110-01">SEC-110</a>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/Projects">Projects</a>
 </summary>
 <ul>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Nmap-command-in-kali-linux">Nmap in Kali</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Popping-Shells">Popping Shells</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Backdoor-Programs">Backdoor Programs</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Data-Exfiltration">Data Exfiltration</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Docker-Project">Docker Project</a></li>
+<li><a href="https://docs.google.com/document/d/1xgcQfHvn-zZx1pgiGlmD68NAUMGga55DfbJGeN2RESE/edit?tab=t.0#heading=h.i5147hdriq0v">Simulated Keylogger Attack</a></li>
+<li><a href="https://docs.google.com/document/d/1EwDoeQkLZeISpVi4aPV9rSVrDNFlZAcPXwlYm8m8vok/edit?tab=t.0#heading=h.gb8luv266pup">Ceph Netowrk Management</a></li>
+<li><a href="https://github.com/Benjamin-Coombe/SYS-265-Final-Project/wiki">SYS-265 Final Project</a></li>
 </ul>
 </details>
 
