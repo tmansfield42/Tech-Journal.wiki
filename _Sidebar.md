@@ -26,22 +26,13 @@
 </details>
 <details>
 <summary>
-<a href="https://github.com/tmansfield42/Tech-Journal/wiki/NET-150">NET-150</a>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/NET-150">Sophomore Year</a>
 </summary>
 <ul> 
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Network-Connectivity-testing">Network Connectivity testing</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices">Intro to Packet Tracer</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Observing-LAN-Activity">Observing LAN Activity</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/ARP-Observation">ARP Observation</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Exploring-Broadcast-Domains">Exploring Broadcast Domains</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Observing-ARP-in-Packet-Tracer">Observing ARP in Packet Tracer</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Simple-Routing">Simple Routing</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Creating-a-network">Creating a Network</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Simple-2-Network-Packet-Tracer-Lab">Simple 2-Network Packet Tracer Lab</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/VLSM-Lab">VLSM Lab</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/RIP-Lab">RIP Lab</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/VLANs-in-Packet-Tracer">VLANs in Packet Tracer</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Building-a-WLAN">Building a WLAN</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90255">SYS-255</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/NET%E2%80%90215">NET-215 (N/A)</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90265">SYS-265</a></li>
+
 
 </ul>
 </details>
