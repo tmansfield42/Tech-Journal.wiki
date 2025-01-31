@@ -14,10 +14,12 @@
 
 <details>
 <summary>
-<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS-140">SYS-140</a>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/Freshman-Year">Freshman Year</a>
 </summary>
 <ul> 
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Processing-RAM-with-Volatility">Processing RAM with Volatility</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SEC-110-01">SEC-110</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS-140">SYS-140</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/NET-150">NET-150</a></li>
 
 
 </ul>
