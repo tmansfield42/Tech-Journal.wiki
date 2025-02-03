@@ -52,7 +52,7 @@
 
 <details>
 <summary>
-<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90265">SYS-265</a>
+<a href="https://github.com/tmansfield42/Tech-Journal/wiki/Senior-Year">Senior Year</a>
 </summary>
 <ul>
 <li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SNMP-Lab">SNMP</a></li>
