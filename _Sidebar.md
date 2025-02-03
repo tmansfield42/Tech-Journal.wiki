@@ -41,9 +41,9 @@
 <a href="https://github.com/tmansfield42/Tech-Journal/wiki/Junior-Year">Junior Year</a>
 </summary>
 <ul> 
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-1-%E2%80%90-Environment-Setup">Environment Setup</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab2-%E2%80%90-DNS">DNS + ADDS</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Lab-3-%E2%80%90-Linux">Linux</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/NET%E2%80%90330">NET-330</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90360-Cloud-Admin">SYS-360 Cloud Admin</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SEC%E2%80%90350-Enterprise-and-Network-Security-Controls">SEC-350 Enterprise Security Controls</a></li>
 </ul>
 </details>
 
