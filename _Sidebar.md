@@ -55,23 +55,15 @@
 <a href="https://github.com/tmansfield42/Tech-Journal/wiki/Senior-Year">Senior Year</a>
 </summary>
 <ul>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SNMP-Lab">SNMP</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Docker">Docker</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SNMP-Lab">N/A</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Docker">N/A (not a senior yet)</a></li>
 
 </ul>
 </details>
 
 
 
-</ul>
-</details>
-<details>
-<summary>
-<a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90255">NET-215</a>
-</summary>
-<ul> 
-<li><a href="LINKGOESHERE">Lab1</a></li>
-<li><a href="LINKGOESHERE">Lab2</a></li>
+
 
 
 
