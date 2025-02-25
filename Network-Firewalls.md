@@ -56,4 +56,7 @@ You will need to be able to create firewall rules that allow or deny specific IP
 ```set firewall name LAN-to-MGMT rule 2 source address '172.16.150.10'```
 
 
+In order to dump the configuration commands, you must export it by running the following command:
+
+```show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"```
 
