@@ -55,8 +55,8 @@
 <a href="https://github.com/tmansfield42/Tech-Journal/wiki/Senior-Year">Senior Year</a>
 </summary>
 <ul>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SNMP-Lab">N/A</a></li>
-<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/Docker">N/A (not a senior yet)</a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SYS%E2%80%90320-%E2%80%90-Automation-&-Scripting">SYS-320 Automation & Scripting/a></li>
+<li><a href="https://github.com/tmansfield42/Tech-Journal/wiki/SEC%E2%80%90335-%E2%80%90-Ethical-Hacking">SEC-335 Ethical Hacking</a></li>
 
 </ul>
 </details>
