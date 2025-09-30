@@ -5,3 +5,5 @@ Landing page for Eth Hack (SEC-335)
 [Nmap controls](https://github.com/tmansfield42/Tech-Journal/wiki/NMAP-controls)
 
 [DNS Enumeration](https://github.com/tmansfield42/Tech-Journal/wiki/DNS-Enumeration)
+
+[Exploiting Cupcake](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Cupcake)
