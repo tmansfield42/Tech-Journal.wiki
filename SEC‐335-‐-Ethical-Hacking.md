@@ -7,3 +7,5 @@ Landing page for Eth Hack (SEC-335)
 [DNS Enumeration](https://github.com/tmansfield42/Tech-Journal/wiki/DNS-Enumeration)
 
 [Exploiting Cupcake](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Cupcake)
+
+[Password Guessing](https://github.com/tmansfield42/Tech-Journal/wiki/Password%E2%80%90Guessing)
