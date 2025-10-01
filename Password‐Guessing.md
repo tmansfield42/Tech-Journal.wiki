@@ -34,7 +34,14 @@ rsmangler -f frodo_small.txt --min 9 ---max 12 -o frodo_mangled.txt
 rsmangler -f bilbo_small.txt --min 9 ---max 12 -o bilbo_mangled.txt 
 ```
 
-```-f``` : File source (i.e. what is rsmangler going to add things like numbers, special characters, etc. to)
+```-f``` : **File source** (i.e. what is rsmangler going to add things like numbers, special characters, etc. to)
 
+```--min``` : **Minimum amount of characters**
 
+```--max``` : **Maximum amount of characters**
 
+```-o``` : **Output file**
+
+# Issues & Notes
+
+I didn't have many issues in this lab besides rsmangler and the OOM conflict I mentioned earlier. For Hydra, I had a little trouble
