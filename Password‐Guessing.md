@@ -44,4 +44,30 @@ rsmangler -f bilbo_small.txt --min 9 ---max 12 -o bilbo_mangled.txt
 
 # Issues & Notes
 
-I didn't have many issues in this lab besides rsmangler and the OOM conflict I mentioned earlier. For Hydra, I had a little trouble
+I didn't have many issues in this lab besides rsmangler and the OOM conflict I mentioned earlier. For Hydra, I had a little trouble finding the correct module to use for bruteforcing. 
+
+### - Hydra using **SSH -**
+
+For ssh, I used this command:
+
+```hydra -l peregrin.took -P pippin_mangled.txt -s 22 -f 10.0.5.21 ssh -t 4```
+
+Here, ```-l``` is username, ```-P``` is the wordlist to bruteforce from, ```-s``` is the port ```-f``` is the target and ```ssh``` is the "module" and ```-t 4``` is the limit of tasks you enact on the server. I limited it to 4 so there's only 4 tasks at a time for SSH.
+ ___
+### - Hydra using HTTP -
+
+I had a problem with trying to bruteforce the /admin page as I was using the wrong HTTP method. Hydra allows you to bruteforce HTML form logins (i.e. POST forms) along with HTTP Basic Auth. The 10.0.5.21/admin page uses HTTP Basic Auth which is just the default popup when you require credentials before accessing a page. As compared to an actual login form where it doesn't provide a popup and is just a form you fill out like how most website logins work.
+
+
+For HTML POST Forms:
+
+```hydra -l frodo -P frodo_mangled.txt 10.0.5.21 http-post-form "/admin:username=^USER^&password=^PASS^:F=incorrect"```
+
+```http-post-form``` : Defines that you're bruteforcing an HTML login form and not the popup window we see on 10.0.5.21/admin
+
+```/admin:username=^USER^&password=^PASS^``` : Defines username and password 
+
+```:F``` : String that appears when you're wrong. In this case it's the string "incorrect" 
+
+
+
