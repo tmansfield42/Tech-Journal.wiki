@@ -19,5 +19,12 @@ In the image attached, I catted /etc/shadow, this provides us with the following
 
 The unwritten info is important for other use-cases, but for this lab it isn't necessary to include.
 
+### Using JohnTheRipper (JtR)
+
+JtR is a tool used for hash cracking, you need to provide a wordlist and the file containing the unshadowed hashes (unshadowed.txt in my example above).
+
+***IMPORTANT: IF YOU DO NOT GIVE IT A WORDLIST FILE IT WILL GO TO INCREMENTAL MODE AND TRIES ALL POSSIBLE MATCHES, I WAITED 35 MINUTES BEFORE REALIZING WHAT HAPPENED***
+
+```john --wordlist=/usr/share/wordlists/rockyou.txt --format=sha512crypt unshadowed.txt```
 
 
