@@ -19,6 +19,8 @@ In the image attached, I catted /etc/shadow, this provides us with the following
 
 The unwritten info is important for other use-cases, but for this lab it isn't necessary to include.
 
+**If you dont know what hash type your password hash is, you can usually just check it using this handy wiki link: https://en.wikipedia.org/wiki/Crypt_(C)#Key_derivation_functions_supported_by_crypt**
+
 ### Using JohnTheRipper (JtR)
 ___
 JtR is a tool used for hash cracking, you need to provide a wordlist and the file containing the unshadowed hashes (unshadowed.txt in my example above).
