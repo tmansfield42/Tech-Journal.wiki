@@ -1,6 +1,6 @@
 Landing page for Eth Hack (SEC-335)
 
-## [passwords.md](youtube.com)
+## [passwords.md](https://github.com/tmansfield42/Tech-Journal/wiki/passwords.md)
 
 
 
