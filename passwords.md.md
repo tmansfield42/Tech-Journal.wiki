@@ -9,7 +9,7 @@
 | peregrin.took | 28Peregrin | ssh | 
 | samwise.gamgee | Mallorn79 | ssh |
 |  | AFTER FIRST CRACK | |
-| gandalf.grey | gandalfrockyou | /etc/passwd cracks|
-| galadriel | galadrielarwen111| /etc/passwd cracks | 
-| BoRomir2000Z | boromir | /etc/passwd cracks| 
+| gandalf.grey | gandalfrockyou | ssh |
+| galadriel | galadrielarwen111| ssh  | 
+| BoRomir2000Z | boromir | ssh | 
 
