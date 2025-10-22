@@ -11,5 +11,5 @@
 |  | AFTER FIRST CRACK | |
 | gandalf.grey | gandalfrockyou | ssh |
 | galadriel | galadrielarwen111| ssh  | 
-| BoRomir2000Z | boromir | ssh | 
+| boromir | BoRomir2000Z | ssh | 
 
