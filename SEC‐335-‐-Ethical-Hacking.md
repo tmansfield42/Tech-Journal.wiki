@@ -17,3 +17,5 @@ Landing page for Eth Hack (SEC-335)
 [Password Guessing 2](https://github.com/tmansfield42/Tech-Journal/wiki/Password-Cracking-2)
 
 [Exploiting Pippin](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Pippin)
+
+[Weevely](https://github.com/tmansfield42/Tech-Journal/wiki/Weevely)
