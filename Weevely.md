@@ -38,3 +38,4 @@ Do the following:
 
 - ```sudo nano /usr/share/weevely/modules/backdoor/tcp.py``` and in **line 6** change ```telnetlib``` to ```telnetlib3```
 
+- create a new backdoor, you can use the same password
