@@ -23,3 +23,18 @@ ___
 ```:audit filesystem```
 
 *allows you to audit the filesystem, if commands like id, whoami, etc. arent working, typing this fixed that issue*
+___
+# Problems
+
+recieving ```no module named 'telnetlib'``` when trying to access the backdoor via http request
+
+(https://github.com/threat9/routersploit/issues/860)
+
+Do the following: 
+
+- ```sudo pip install telnetlib3 --break-system-packages```
+
+- telnetlib is deprecated in newer versions of python, this tool still uses the old telnetlib
+
+- ```sudo nano /usr/share/weevely/modules/backdoor/tcp.py``` and in **line 6** change ```telnetlib``` to ```telnetlib3```
+
