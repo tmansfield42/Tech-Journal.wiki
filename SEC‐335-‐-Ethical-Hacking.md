@@ -19,3 +19,5 @@ Landing page for Eth Hack (SEC-335)
 [Exploiting Pippin](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Pippin)
 
 [Weevely](https://github.com/tmansfield42/Tech-Journal/wiki/Weevely)
+
+[Reverse Shells](https://github.com/tmansfield42/Tech-Journal/wiki/Reverse-Shells)
