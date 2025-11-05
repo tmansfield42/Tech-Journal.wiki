@@ -10,6 +10,8 @@ All of my projects, notes, documentation and more from my classes!
 
 [SYS-265 Final Project](https://github.com/Benjamin-Coombe/SYS-265-Final-Project/wiki)
 
+[OSQuery](https://github.com/tmansfield42/Osquery/wiki/Osquery)
+
 # Freshman Year
 [SEC-110  -   Cybersecurity Fundamentals](https://github.com/tmansfield42/Tech-Journal/wiki/SEC-110-01)
 
