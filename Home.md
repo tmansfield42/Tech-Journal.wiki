@@ -1,4 +1,4 @@
-Documentation, notes, and more from my classes!
+All of my projects, notes, documentation and more from my classes!
 
 # Projects
 
