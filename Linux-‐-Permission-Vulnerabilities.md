@@ -6,6 +6,8 @@
 
 ### Finds globally writeable files
 
+```find / -perm -o=w 2>/dev/null
+
 ```find / -perm -o=w -not -path "/sys/*" -not -path "/proc/*" -name "s*" 2>/dev/null```
 
 ### find options 
