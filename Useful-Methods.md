@@ -24,4 +24,9 @@ hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
 
 ```cewl -m 4 http://10.0.5.21/page1/info -w <outfile.txt>```: custom wordlist generator
 
-```rsmangler -f customwordlist.txt --min 9 ---max 12 -o mangled.txt```
+```rsmangler -f customwordlist.txt --min 9 ---max 12 -o mangled.txt```: adds characters & vastly increases wordlist size
+
+```hydra -l <username> -P mangledwordlist.txt -s 22 -f <targetip> ssh -t 4```: bruteforces ssh attempts with a wordlist.
+
+
+
