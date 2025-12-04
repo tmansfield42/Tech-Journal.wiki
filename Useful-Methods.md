@@ -21,3 +21,5 @@ hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
 
 
 [explains hash cracking & basic mysql commands](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Pippin) [+1](https://github.com/tmansfield42/Tech-Journal/wiki/Password-Cracking-2)
+
+```cewl -m 4 http://10.0.5.21/page1/info -w <outfile.txt>```: custom wordlist generator
