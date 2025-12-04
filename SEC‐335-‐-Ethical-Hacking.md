@@ -24,4 +24,4 @@ Landing page for Eth Hack (SEC-335)
 
 [Exploiting Gloin](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Gloin)
 
-[Exploitinm Nancurunir](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Nancurunir)
+[Exploiting Nancurunir](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Nancurunir)
