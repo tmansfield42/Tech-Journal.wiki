@@ -20,4 +20,4 @@ hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
 [weevely backdoors](https://github.com/tmansfield42/Tech-Journal/wiki/Weevely)
 
 
-[explains hash cracking & basic mysql commands](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Pippin)
+[explains hash cracking & basic mysql commands](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Pippin) [+1](https://github.com/tmansfield42/Tech-Journal/wiki/Password-Cracking-2)
