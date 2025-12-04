@@ -5,7 +5,7 @@
 ```grep <2018> search <phpmyadmin>```: Filter search for specific disclosure years
 
 
-<img width="1449" height="87" alt="image" src="https://github.com/user-attachments/assets/c3e2a6fd-80ca-4956-a44c-a5899fc881fd" />
+<img width="764" height="83" alt="image" src="https://github.com/user-attachments/assets/c2707996-5694-43b8-a148-dd6d754227d0" />
 
 
 
