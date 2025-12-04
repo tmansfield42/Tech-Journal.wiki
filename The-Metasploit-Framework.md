@@ -4,6 +4,11 @@
 
 ```grep <2018> search <phpmyadmin>```: Filter search for specific disclosure years
 
+
+<img width="1449" height="87" alt="image" src="https://github.com/user-attachments/assets/c3e2a6fd-80ca-4956-a44c-a5899fc881fd" />
+
+
+
 ```use <exploit/multi/http/phpmyadmin_lfi_rce>```: Choose a module to work with
 
 ```options```: display all options for module, check all required settings
