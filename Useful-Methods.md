@@ -10,3 +10,14 @@ host discovery:
 
 ```searchsploit -m /php/webapps/<code.py>```: -m copies exploit to your current directory
 
+
+```
+echo "4214db3884e9cd913b49b5b44e49ae96" > hash.txt
+
+hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
+```
+
+[weevely backdoors](https://github.com/tmansfield42/Tech-Journal/wiki/Weevely)
+
+
+[explains hash cracking & basic mysql commands](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Pippin)
