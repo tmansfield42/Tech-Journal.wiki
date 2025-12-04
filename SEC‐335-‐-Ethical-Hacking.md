@@ -23,3 +23,5 @@ Landing page for Eth Hack (SEC-335)
 [Reverse Shells](https://github.com/tmansfield42/Tech-Journal/wiki/Reverse-Shells)
 
 [Exploiting Gloin](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Gloin)
+
+[Exploitinm Nancurunir](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Nancurunir)
