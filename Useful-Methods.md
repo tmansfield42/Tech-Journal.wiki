@@ -8,5 +8,5 @@ host discovery:
 
 ```searchsploit phpmyadmin 4.8.1```: good search tool
 
-```searchsploit -m /php/webapps/<code.py>```: copies exploit to a file
+```searchsploit -m /php/webapps/<code.py>```: -m copies exploit to your current directory
 
