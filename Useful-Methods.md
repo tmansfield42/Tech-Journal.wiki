@@ -12,6 +12,9 @@ host discovery:
 
 
 ```
+
+### Hashed password
+
 echo "4214db3884e9cd913b49b5b44e49ae96" > hash.txt
 
 hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
