@@ -26,6 +26,8 @@ Landing page for Eth Hack (SEC-335)
 
 [Exploiting Gloin](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Gloin)
 
+[Linux Permissions Vulnerabilities](https://github.com/tmansfield42/Tech-Journal/wiki/Linux-%E2%80%90-Permission-Vulnerabilities)
+
 [Exploiting Nancurunir](https://github.com/tmansfield42/Tech-Journal/wiki/Exploiting-Nancurunir)
 
 [The Metasploit Framework](https://github.com/tmansfield42/Tech-Journal/wiki/The-Metasploit-Framework)
