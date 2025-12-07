@@ -2,6 +2,8 @@ Landing page for Eth Hack (SEC-335)
 
 ## [passwords.md](https://github.com/tmansfield42/Tech-Journal/wiki/passwords.md)
 
+## [Useful Methods](https://github.com/tmansfield42/Tech-Journal/wiki/Useful-Methods)
+
 
 
 [Passive Recon](https://github.com/tmansfield42/Tech-Journal/wiki/Passive-Recon)
