@@ -38,6 +38,8 @@ set service dns forwarding listen-address 10.0.17.2
 set service dns forwarding name-server 192.168.4.4
 set service dns forwarding name-server 192.168.4.5
 set service dns forwarding allow-from 0.0.0.0/0
+set system name-server 192.168.4.4
+set system name-server 192.168.4.5
 ```
 ```
 Static route:
@@ -60,24 +62,25 @@ set nat source rule 10 translation address masquerade
 ```
 zones:
 
-set firewall zone LAN interface eth0
-set firewall zone WAN interface eth1
+set firewall zone lan interface eth0
+set firewall zone lan from wan firewall name wan-to-lan
+set firewall zone wan interface eth1
+set firewall zone wan from lan firewall name lan-to-wan
 
 set firewall interface eth0 local name lan-local
 set firewall interface eth1 local name wan-local
 
-set firewall name LOCAL-ALLOW default-action accept
-
-set firewall name LAN-TO-WAN default-action accept
-set firewall name WAN-TO-LAN default-action accept
-
-set firewall zone local from LAN firewall name LOCAL-ALLOW
-set firewall zone local from WAN firewall name LOCAL-ALLOW
+set firewall name lan-to-wan default-action accept
+set firewall name wan-to-lan default-action accept
 
 set firewall name LAN-LOCAL default-action accept
 set firewall interface eth0 local name LAN-LOCAL
 
-
 set firewall name WAN-LOCAL default-action accept
 set firewall interface eth1 local name WAN-LOCAL
+
+
+
+
+
 ```
