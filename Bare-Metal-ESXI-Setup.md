@@ -79,8 +79,4 @@ set firewall interface eth0 local name LAN-LOCAL
 set firewall name WAN-LOCAL default-action accept
 set firewall interface eth1 local name WAN-LOCAL
 
-
-
-
-
 ```
