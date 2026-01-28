@@ -41,6 +41,8 @@ All of my projects, notes, documentation and more from my classes!
 
 [SEC‐335  ‐  Ethical Hacking](https://github.com/tmansfield42/Tech-Journal/wiki/SEC%E2%80%90335-%E2%80%90-Ethical-Hacking)
 
+[SEC-480  -  Advanced Topics in Cyber Security](https://github.com/tmansfield42/Tech-Journal/wiki/Advanced-Topics-in-Cyber-Security)
+
 # Troubleshooting 
 
 [Missing Network controller driver Windows 10 (HP Laptop)](https://github.com/tmansfield42/Tech-Journal/wiki/FIXED-%E2%80%90-Missing-Network-controller-driver-Windows-10-(HP-Laptop))
