@@ -1,1 +1,1 @@
-[Bare Metal ESXI Setup](url)
+[Bare Metal ESXI Setup](https://github.com/tmansfield42/Tech-Journal/wiki/Bare-Metal-ESXI-Setup)
