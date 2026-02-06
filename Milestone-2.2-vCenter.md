@@ -26,6 +26,7 @@ This will prompt the UI installer to run and you can begin the installation. Cho
 
 <img width="962" height="640" alt="image" src="https://github.com/user-attachments/assets/9b898b56-2387-4386-8ccd-abd1e58401a4" />
 
+<img width="975" height="663" alt="image" src="https://github.com/user-attachments/assets/a003fd4a-b4be-43a1-9f4c-161508d319a5" />
 
 
 Lastly, just create a  default vcenter domain & admin ```administrator@vsphere.local``` is a good default
