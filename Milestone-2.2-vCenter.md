@@ -28,5 +28,10 @@ This will prompt the UI installer to run and you can begin the installation. Cho
 
 
 
+Lastly, just create a  default vcenter domain & admin ```administrator@vsphere.local``` is a good default
+
+
+
+
 
 
