@@ -13,9 +13,11 @@ Open a powershell prompt in Administrator mode and type ```sconfig```
 <img width="716" height="438" alt="image" src="https://github.com/user-attachments/assets/f3036f30-5f92-4a58-82a6-ffdf2da1fcde" />
 
 
-Select 5: Change to manual windows updates
-Select 9: Change timezone to Eastern
-Select 6: Install updates - ALL (you will need an internet connection, or it will say ‘no applicable updates’)
+**Select 5**: Change to manual windows updates
+
+**Select 9**: Change timezone to Eastern
+
+**Select 6**: Install updates - ALL (you will need an internet connection, or it will say ‘no applicable updates’)
 This is going to take multiple reboots, continue rebooting, searching for more updates and installing until no more updates are found. This will take hours (plural).
 
 
