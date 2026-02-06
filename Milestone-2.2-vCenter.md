@@ -44,6 +44,8 @@ Right click and choose "Add Host"
 
 <img width="1157" height="380" alt="image" src="https://github.com/user-attachments/assets/c4c7d8cf-a0f1-4dc6-aba5-34d56a9fffb3" />
 
+login with ```root``` ```esxi_password``` creds
+
 
 
 
