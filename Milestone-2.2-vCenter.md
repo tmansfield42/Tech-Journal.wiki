@@ -32,6 +32,17 @@ This will prompt the UI installer to run and you can begin the installation. Cho
 Lastly, just create a  default vcenter domain & admin ```administrator@vsphere.local``` is a good default
 
 
+Navigate to vcenter.michael.local
+
+<img width="820" height="640" alt="image" src="https://github.com/user-attachments/assets/2f9c8103-62c7-410c-ba12-50e8ba359796" />
+
+Add a datacenter
+
+<img width="426" height="249" alt="image" src="https://github.com/user-attachments/assets/22b2c446-acc0-450c-92d7-c14352dbc175" />
+
+Right click and choose "Add Host"
+
+<img width="1157" height="380" alt="image" src="https://github.com/user-attachments/assets/c4c7d8cf-a0f1-4dc6-aba5-34d56a9fffb3" />
 
 
 
