@@ -53,3 +53,78 @@ Once sysprep is complete, take a snapshot and set up basic network settings:
 
 <img width="605" height="154" alt="image" src="https://github.com/user-attachments/assets/fe35c7df-557f-4cb0-8fca-966fc60d346c" />
 
+
+Rename your computer to something like DC1-michael 
+
+Powershell: ```Rename-Computer -NewName "Computer Name"```
+
+
+Now we are going to configure active directory via ssh. These are just powershell commands so you can do them through powershell as well.
+
+### Configure Active Directory with Powershell
+
+
+```
+
+
+Install-WindowsFeature -Name AD-Domain-Services -IncludeManagementTools
+
+Install-ADDSForest `
+    -DomainName "michael.local" `
+    -DomainNetBIOSName "MICHAEL" `
+    -InstallDns:$true `
+    -SafeModeAdministratorPassword (ConvertTo-SecureString "PASSWORD" -AsPlainText -Force) `
+    -Force:$true
+
+Install-WindowsFeature -Name DNS -IncludeManagementTools
+
+Add-DnsServerPrimaryZone -Name "michael.local" -ReplicationScope "Forest"
+
+Add-DnsServerPrimaryZone -NetworkID "10.0.17.0/24" -ReplicationScope "Forest"
+
+Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "michael.local" -IPv4Address "10.0.17.3" -CreatePtr
+Add-DnsServerResourceRecordA -Name "480-fw" -ZoneName "michael.local" -IPv4Address "10.0.17.2" -CreatePtr
+Add-DnsServerResourceRecordA -Name "xubuntu-wan" -ZoneName "michael.local" -IPv4Address "10.0.17.100" -CreatePtr
+
+Add-DnsServerResourceRecordPtr -Name "4" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "dc1.michael.local"
+
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
+
+Enable-NetFirewallRule -DisplayGroup "RDP"
+
+Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp' -Name "UserAuthentication" -Value 0
+
+Install-WindowsFeature -Name DHCP -IncludeManagementTools
+
+Add-DhcpServerInDC -DnsName "dc1.michael.local" -IPAddress 10.0.17.4
+
+Set-ItemProperty -Path 'HKLM:\SOFTWARE\Microsoft\ServerManager\Roles\12' -Name "ConfigurationState" -Value 2
+
+
+Add-DhcpServerv4Scope `
+    -Name "480-WAN Scope" `
+    -StartRange 10.0.17.101 `
+    -EndRange 10.0.17.150 `
+    -SubnetMask 255.255.255.0 `
+    -State Active
+
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -Router 10.0.17.2
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsServer 10.0.17.4
+Set-DhcpServerv4OptionValue -ScopeId 10.0.17.0 -DnsDomain "michael.local"
+Restart-Service DHCPServer
+
+# Create adm user
+New-ADUser `
+    -Name "michael-adm" `
+    -SamAccountName "michael-adm" `
+    -UserPrincipalName "michael-adm@michael.local" `
+    -AccountPassword (ConvertTo-SecureString "PASSWORD" -AsPlainText -Force) `
+    -Enabled $true `
+    -PasswordNeverExpires $true `
+    -ChangePasswordAtLogon $false
+
+Add-ADGroupMember -Identity "Domain Admins" -Members "michael-adm"
+Add-ADGroupMember -Identity "Enterprise Admins" -Members "michael-adm"
+Add-ADGroupMember -Identity "Schema Admins" -Members "michael-adm"
+```
+
