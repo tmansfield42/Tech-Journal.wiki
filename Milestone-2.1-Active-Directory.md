@@ -10,6 +10,7 @@ On the screen where you are prompted to set an admin password, use CTRL+SHIFT+F3
 
 Open a powershell prompt in Administrator mode and type ```sconfig```
 
+<img width="716" height="438" alt="image" src="https://github.com/user-attachments/assets/f3036f30-5f92-4a58-82a6-ffdf2da1fcde" />
 
 
 Select 5: Change to manual windows updates
@@ -47,4 +48,8 @@ wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/bas
 C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.xml
 powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 ```
+
+Once sysprep is complete, take a snapshot and set up basic network settings:
+
+<img width="605" height="154" alt="image" src="https://github.com/user-attachments/assets/fe35c7df-557f-4cb0-8fca-966fc60d346c" />
 
