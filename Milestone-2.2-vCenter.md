@@ -47,5 +47,8 @@ Right click and choose "Add Host"
 login with ```root``` ```esxi_password``` creds
 
 
+<img width="1049" height="556" alt="image" src="https://github.com/user-attachments/assets/34bb79f1-db5a-4be1-a27a-964463bbd2f0" />
 
+
+Here they are connected!
 
