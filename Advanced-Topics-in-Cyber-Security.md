@@ -1,1 +1,5 @@
 [Bare Metal ESXI Setup](https://github.com/tmansfield42/Tech-Journal/wiki/Bare-Metal-ESXI-Setup)
+
+[Milestone 2.1 Active Directory](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-2.1-Active-Directory)
+
+[Milestone 2.2 vCenter](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-2.2-vCenter)
