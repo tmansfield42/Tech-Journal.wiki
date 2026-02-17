@@ -4,4 +4,7 @@
 
 [Milestone 2.2 vCenter](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-2.2-vCenter)
 
+[Milestone 3 vCenter SSO](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-3-vCenter-SSO)
+
 [Milestone 4 PowerCLI and Linked Clones](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-4)
+
