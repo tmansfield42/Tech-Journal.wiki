@@ -9,3 +9,9 @@ Restart-Service w32time
 
 w32tm /resync /force
 ```
+
+# Configuring SSO
+
+In vCenter, go to: Administration->Single Sign On->Configuration and add your AD domain
+
+<img width="1871" height="746" alt="image" src="https://github.com/user-attachments/assets/8d231ab0-bfa3-4332-a87b-1de33e277461" />
