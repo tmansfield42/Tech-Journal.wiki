@@ -29,3 +29,18 @@ in VSCode go to 480-utils.psm1 and cd./modules
 ### Import 480-utils
 
 ```Import-Module '480-utils' -Force```
+
+Now, you can run commands, functions, etc. that you create in the 480-utils.psm1 file. I created a function as so:
+
+
+```
+
+function 480Banner(){
+
+Write-Host "hello"
+
+}
+
+```
+
+and typing ```480Banner``` after importing the module, it returned "hello"
