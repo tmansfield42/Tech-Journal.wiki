@@ -14,6 +14,11 @@
 git config --global user.name "username"
 git config --global user.email "your.email@example.com"
 ```
+if you want to authenticate through browser try this:
+```
+sudo apt install gh
+gh auth login
+```
 
 ### Basic git commands
 
