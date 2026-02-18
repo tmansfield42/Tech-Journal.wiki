@@ -47,4 +47,4 @@ All of my projects, notes, documentation and more from my classes!
 
 [Missing Network controller driver Windows 10 (HP Laptop)](https://github.com/tmansfield42/Tech-Journal/wiki/FIXED-%E2%80%90-Missing-Network-controller-driver-Windows-10-(HP-Laptop))
 
-[Simplle Github Setup Guide](https://github.com/tmansfield42/Tech-Journal/wiki/Simple-Github-Setup-guide)
+[Simple Github Setup Guide](https://github.com/tmansfield42/Tech-Journal/wiki/Simple-Github-Setup-guide)
