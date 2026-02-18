@@ -18,6 +18,8 @@ if you want to authenticate through browser try this:
 ```
 sudo apt install gh
 gh auth login
+gh auth setup-git
+
 ```
 
 ### Basic git commands
