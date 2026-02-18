@@ -8,3 +8,5 @@
 
 [Milestone 4 PowerCLI and Linked Clones](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-4)
 
+[Milestone 5 Developing a Powershell Module](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-5-Developing-a-Powershell-Module)
+
