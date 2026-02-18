@@ -22,6 +22,6 @@ Go back two directories and type
 
 in VSCode go to 480-utils.psm1 and cd./modules
 
-type 
+### Append your github path to the end of $env:PSModulePath
 
 ```code $profile``` and write ``` $env:PSModulePath = $env:PSModulePath + ":/home/michael/Tech-Journal/SEC-480/Modules" ```
