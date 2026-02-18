@@ -43,6 +43,8 @@ All of my projects, notes, documentation and more from my classes!
 
 [SEC-480  -  Advanced Topics in Cyber Security](https://github.com/tmansfield42/Tech-Journal/wiki/Advanced-Topics-in-Cyber-Security)
 
-# Troubleshooting 
+# Troubleshooting & Miscellaneous Documentation
 
 [Missing Network controller driver Windows 10 (HP Laptop)](https://github.com/tmansfield42/Tech-Journal/wiki/FIXED-%E2%80%90-Missing-Network-controller-driver-Windows-10-(HP-Laptop))
+
+[Simplle Github Setup Guide](https://github.com/tmansfield42/Tech-Journal/wiki/Simple-Github-Setup-guide)
