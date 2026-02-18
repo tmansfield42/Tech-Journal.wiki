@@ -24,4 +24,4 @@ in VSCode go to 480-utils.psm1 and cd./modules
 
 type 
 
-```code $profile``` and write ```$env:PSModulePath = $env:PSModulePath + ":/home/michael/Tech-Journal/SEC-480/Modules"```
+```code $profile``` and write ``` $env:PSModulePath = $env:PSModulePath + ":/home/michael/Tech-Journal/SEC-480/Modules" ```
