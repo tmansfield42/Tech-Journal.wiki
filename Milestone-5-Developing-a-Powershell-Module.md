@@ -10,3 +10,18 @@
 ```
 New-ModuleManifest -Path .\480-utils.psd1 -Author 'tmansfield42' -CompanyName 'Sec480' -RootModule '480-utils.psm1' -Description 'vsphere automation module for SEC-480'
 ```
+create the .psm1 file
+```touch 480-utils.psm1```
+
+### In VSCode
+
+
+Go back two directories and type
+
+```code .```
+
+in VSCode go to 480-utils.psm1 and cd./modules
+
+type 
+
+```code $profile``` and write ```$env:PSModulePath = $env:PSModulePath + ":/home/michael/Tech-Journal/SEC-480/Modules"
