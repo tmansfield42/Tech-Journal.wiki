@@ -25,3 +25,7 @@ in VSCode go to 480-utils.psm1 and cd./modules
 ### Append your github path to the end of $env:PSModulePath
 
 ```code $profile``` and write ``` $env:PSModulePath = $env:PSModulePath + ":/home/michael/Tech-Journal/SEC-480/Modules" ```
+
+### Import 480-utils
+
+```Import-Module '480-utils' -Force```
