@@ -34,13 +34,11 @@ Now, you can run commands, functions, etc. that you create in the 480-utils.psm1
 
 
 ```
-
 function 480Banner(){
 
 Write-Host "hello"
 
 }
-
 ```
 
 and typing ```480Banner``` after importing the module, it returned "hello"
