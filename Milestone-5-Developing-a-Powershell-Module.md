@@ -62,3 +62,18 @@ However, in the first line of the Powershell Module Path, I noticed it said /hom
 
 <img width="1154" height="94" alt="image" src="https://github.com/user-attachments/assets/44df3a39-e32d-4536-8eff-38a4c84f6d54" />
 
+
+My solution was simple, I just added ":/home/michael/.local/share/powershell/Modules" to the end of $env:PSModulePath via $profile:
+
+(IN VSCODE)
+
+```code $profile```
+
+go to the new tab VSCode opens:
+```
+
+$env:PSModulePath = $env:PSModulePath + ":/home/michael/Tech-Journal/SEC-480/modules/480-utils" + ":/home/michael/.local/share/powershell/Modules"
+
+```
+
+Restart VSCode and you should be able to run PowerCLI in your VSCode environment!
