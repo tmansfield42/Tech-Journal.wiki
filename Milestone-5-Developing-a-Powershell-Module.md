@@ -43,5 +43,6 @@ Write-Host "hello"
 
 and typing ```480Banner``` after importing the module, it returned "hello"
 
+Here is my final code: [Tech-Journal/SEC-480/modules/480-utils](https://github.com/tmansfield42/Tech-Journal/tree/main/SEC-480/modules/480-utils)
 
 Next, create a config file and a driver.ps1 file to run the code in 480-utils.psm1
