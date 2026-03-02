@@ -25,7 +25,7 @@ I used the following pages for these modules:
 
 
 
-Deliverable 1: [virtual network](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualnetwork), [virtual port group](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualportgroup)[Virtual Switch](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualswitch). [VMHost](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/vmhost) ```Get-VMGuest -VM 'vmname'``` is also how I got IP
+Deliverable 1: [virtual network](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualnetwork), [virtual port group](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualportgroup) [Virtual Switch](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualswitch). [VMHost](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/vmhost) ```Get-VMGuest -VM 'vmname'``` is also how I got IP
 
 Deliverable 3: ```Start-VM``` ```Stop-VM``` are pre-existing modules in PowerCLI
 
