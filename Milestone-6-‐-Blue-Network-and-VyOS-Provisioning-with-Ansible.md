@@ -31,6 +31,9 @@ There wasn't any issues I had in this lab, just basic troubleshooting issues. To
 
 ### If ssh/port 22 refused:
 
+<img width="1281" height="312" alt="image" src="https://github.com/user-attachments/assets/18e4eb58-a81f-499b-b7d5-791637487b4f" />
+
+
 On vyos, enable ssh
 
 ```
