@@ -18,7 +18,12 @@ In this lab we continued to develop our custom powershell module with multiple n
 Some important documentation that I used was from PowerCLI vCenter documentation: https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/
 
 
-I used 
+I used the following pages for these modules
+
+explains VMHost and VMGuest: https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/vmhost
+
+
+Deliverable 1: [virtual network](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualnetwork), [virtual port group](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualportgroup)
 
 # Ansible ping
 
