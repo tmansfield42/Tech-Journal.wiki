@@ -27,3 +27,16 @@ There wasn't any issues I had in this lab, just basic troubleshooting issues. To
 [fw-blue19-vars.txt](https://github.com/tmansfield42/Tech-Journal/blob/main/SEC-480/ansible/fw-blue19-vars.txt)
 
 ```ansible vyos -m ping -i fw-blue19-vars.txt --user vyos --ask-pass```
+
+
+### If ssh/port 22 refused:
+
+On vyos, enable ssh
+
+```
+configure
+set service ssh port 22
+commit
+save
+exit
+```
