@@ -14,12 +14,13 @@ In this lab we continued to develop our custom powershell module with multiple n
 
 ```Set-Network```
 
-
+# Documentaion Used
 Some important documentation that I used was from PowerCLI vCenter documentation: https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/
 
 
 I used 
 
+# Ansible ping
 
 There wasn't any issues I had in this lab, just basic troubleshooting issues. To install ansible dependencies follow this link and you can perform a basic ansible ping by a simple ansible playbook here:
 
