@@ -25,3 +25,5 @@ I used
 There wasn't any issues I had in this lab, just basic troubleshooting issues. To install ansible dependencies follow this link and you can perform a basic ansible ping by a simple ansible playbook here:
 
 [fw-blue19-vars.txt](https://github.com/tmansfield42/Tech-Journal/blob/main/SEC-480/ansible/fw-blue19-vars.txt)
+
+```ansible vyos -m ping -i fw-blue19-vars.txt --user vyos --ask-pass```
