@@ -10,3 +10,4 @@
 
 [Milestone 5 Developing a Powershell Module](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-5-Developing-a-Powershell-Module)
 
+[Milestone 6 Blue Network](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-6-%E2%80%90-Blue-Network-and-VyOS-Provisioning-with-Ansible)
