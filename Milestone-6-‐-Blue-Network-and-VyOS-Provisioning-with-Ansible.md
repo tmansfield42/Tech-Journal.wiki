@@ -20,10 +20,9 @@ Some important documentation that I used was from PowerCLI vCenter documentation
 
 I used the following pages for these modules
 
-explains VMHost and VMGuest: https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/vmhost
 
 
-Deliverable 1: [virtual network](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualnetwork), [virtual port group](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualportgroup)
+Deliverable 1: [virtual network](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualnetwork), [virtual port group](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualportgroup). [VMHost](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/vmhost) Get-VMGuest -VM 'vmname' is also how I got IP
 
 # Ansible ping
 
