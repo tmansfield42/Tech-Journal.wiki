@@ -25,16 +25,35 @@ I used the following pages for these modules:
 
 
 
-Deliverable 1: [virtual network](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualnetwork), [virtual port group](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualportgroup) [Virtual Switch](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualswitch). [VMHost](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/vmhost) ```Get-VMGuest -VM 'vmname'``` is also how I got IP
+Deliverable 1: For New-Network [virtual network](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualnetwork), [virtual port group](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualportgroup), [Virtual Switch](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/virtualswitch). For Get-IP [VMHost](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/vmhost) ```Get-VMGuest -VM 'vmname'``` is also how I got IP
 
 Deliverable 3: ```Start-VM``` ```Stop-VM``` are pre-existing modules in PowerCLI
 
-Deliverable 4: 
+Deliverable 4: For Set-Network, I used a lot of the same modules I used in Deliverable 1, but also used [Set-NetworkAdapter](https://developer.broadcom.com/powercli/latest/products/vmwarevsphereandvsan/categories/networkadapter) 
 
 
 # Ansible ping
 
 There wasn't any issues I had in this lab, just basic troubleshooting issues. To install ansible dependencies follow this link and you can perform a basic ansible ping by a simple ansible playbook here:
+
+### Ansible Dependencies [(gmcyber link)](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies/)
+
+```
+sudo apt install sshpass python3-paramiko git
+sudo apt-add-repository ppa:ansible/ansible
+sudo apt update
+sudo apt install ansible
+ansible --version
+```
+
+```
+cat >> ~/.ansible.cfg << EOF                                                               
+[defaults]
+host_key_checking = false
+EOF
+```
+
+
 
 [fw-blue19-vars.txt](https://github.com/tmansfield42/Tech-Journal/blob/main/SEC-480/ansible/fw-blue19-vars.txt)
 
