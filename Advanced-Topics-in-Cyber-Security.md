@@ -14,4 +14,4 @@
 
 [Milestone 6.2 VyOS Provisioning with Ansible](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-6.2-Ansible-Configuration-for-VyOS)
 
-[Milestone 7.1 ](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-7-%E2%80%90-Deploying-&-Post-Provisioning-of-BlueX-Linux-Servers)
+[Milestone 7.1 Deploying & Post Provisioning of BlueX Linux Servers](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-7-%E2%80%90-Deploying-&-Post-Provisioning-of-BlueX-Linux-Servers)
