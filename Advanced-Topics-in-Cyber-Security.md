@@ -17,3 +17,5 @@
 [Milestone 7.1 Deploying & Post Provisioning of BlueX Linux Servers](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-7-%E2%80%90-Deploying-&-Post-Provisioning-of-BlueX-Linux-Servers)
 
 [Milestone 8 Putting the Sec in DevSecOps](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-8-%E2%80%90-Putting-the-Sec-in-DevSecOps)
+
+[Milestone 9 Blue.local](https://github.com/tmansfield42/Tech-Journal/wiki/Milestone-9-%E2%80%90-Blue.local)
